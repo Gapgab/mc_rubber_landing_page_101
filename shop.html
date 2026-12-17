@@ -446,7 +446,7 @@
               </fieldset>
 
               <!-- Facet 6: Price Range -->
-              <fieldset class="facet-group">
+              <fieldset class="facet-group" hidden>
                 <legend class="facet-group__title">ช่วงราคาอ้างอิง</legend>
                 <label class="facet-option">
                   <input type="checkbox" data-facet="price" value="under-100">
@@ -503,8 +503,8 @@
               <span class="sort-controls__label">เรียงตาม:</span>
               <button type="button" class="sort-btn is-active" data-sort="popular" aria-pressed="true">ยอดนิยม</button>
               <button type="button" class="sort-btn" data-sort="bestseller" aria-pressed="false">ขายดี</button>
-              <button type="button" class="sort-btn" data-sort="price-asc" aria-pressed="false">ราคา: ต่ำ–สูง</button>
-              <button type="button" class="sort-btn" data-sort="price-desc" aria-pressed="false">ราคา: สูง–ต่ำ</button>
+              <button type="button" class="sort-btn" data-sort="price-asc" aria-pressed="false" hidden>ราคา: ต่ำ–สูง</button>
+              <button type="button" class="sort-btn" data-sort="price-desc" aria-pressed="false" hidden>ราคา: สูง–ต่ำ</button>
             </div>
           </div>
 
@@ -603,7 +603,7 @@
       <div class="cart-drawer__footer" id="cart-footer">
         <div class="cart-summary-row">
           <span>ยอดประมาณการเบื้องต้น</span>
-          <strong id="cart-subtotal">฿0</strong>
+          <strong id="cart-subtotal">฿??</strong>
         </div>
         <p class="cart-disclaimer">
           ราคาอ้างอิงเบื้องต้น — ทีมงานจะตรวจสอบสต็อก ยืนยันขนาด ID/OD และเสนอราคาจริงตามจำนวนอีกครั้ง

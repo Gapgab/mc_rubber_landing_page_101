@@ -61,8 +61,7 @@
   }
 
   function formatBaht(num) {
-    var n = Number(num) || 0;
-    return '฿' + n.toLocaleString('th-TH');
+    return '฿??';
   }
 
   function getSkuById(id) {
@@ -432,7 +431,7 @@
                 '<span class="sku-price">' + escapeHtml(formatBaht(minPrice)) + '</span>' +
                 '<span class="sku-unit">/ ' + escapeHtml(sku.unit) + '</span>' +
               '</div>' +
-              '<span class="sku-price-note">ราคาอ้างอิงเบื้องต้น</span>' +
+              '<span class="sku-price-note">สอบถามราคา / ขอใบเสนอราคา</span>' +
             '</div>' +
             '<div class="sku-card__actions">' +
               '<button type="button" class="shop-btn shop-btn--primary shop-btn--sm" data-add-cart="' + escapeHtml(sku.id) + '">+ ใส่ตะกร้า</button>' +
