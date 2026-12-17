@@ -1,1328 +1,1388 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MC Rubber — ยางอุตสาหกรรม ยานยนต์ งานรับเหมา</title>
-<meta name="description" content="MC Rubber จำหน่ายยางครบวงจร ท่อยาง โอริง ยางประตู แผ่นยาง สำหรับอุตสาหกรรม ยานยนต์ และงานรับเหมา ราคาส่ง สต็อกพร้อม">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-<style>
-:root {
-  --navy: #1A1A2E;
-  --navy-mid: #252547;
-  --blue: #2563EB;
-  --blue-dark: #1D4ED8;
-  --blue-bright: #3B82F6;
-  --offwhite: #F5F5F0;
-  --amber: #C8A951;
-  --charcoal: #2D2D2D;
-  --mid: #6B6B6B;
-  --line: #D8D8D0;
-  --white: #FFFFFF;
-}
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MC Rubber (เอ็ม ซี รับเบอร์) — ศูนย์รวมความรู้และผลิตภัณฑ์ยาง | ครบ จบ เรื่องยาง</title>
+  <meta name="description" content="MC Rubber (เอ็ม ซี รับเบอร์) ศูนย์รวมความรู้ด้านผลิตภัณฑ์ยางและคู่มือเช็กสเปก ครบ จบ เรื่องยาง วิธีวัด ID/OD/CS เปรียบเทียบวัสดุ EPDM, NBR, Silicone, Viton, NR มาตรฐาน ISO, SAE, JIS, AS568 พร้อมหน้าร้าน 76/13 ถนนแจ้งวัฒนะ บางเขน และ LINE @610leywa">
+  <meta name="keywords" content="MC Rubber, เอ็ม ซี รับเบอร์, ครบ จบ เรื่องยาง, วิธีวัดขนาดสายยาง ID OD, EPDM vs NBR, โอริง AS568 JIS, ท่อยาง, ยางขอบประตู, แผ่นยาง, สายพานลำเลียง, ข้อต่อลม, สายลม PU PE Nylon, แจ้งวัฒนะ บางเขน">
+  <meta name="theme-color" content="#FAFAF7">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23141926'/%3E%3Crect x='3' y='3' width='58' height='58' rx='7' fill='none' stroke='%23B48A2C' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23B48A2C'%3EMC%3C/text%3E%3C/svg%3E">
 
-body {
-  font-family: 'IBM Plex Sans', sans-serif;
-  color: var(--charcoal);
-  background: var(--offwhite);
-  -webkit-font-smoothing: antialiased;
-}
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:site_name" content="MC Rubber (เอ็ม ซี รับเบอร์)">
+  <meta property="og:title" content="MC Rubber — ศูนย์รวมความรู้และผลิตภัณฑ์ยาง | ครบ จบ เรื่องยาง">
+  <meta property="og:description" content="คู่มือวัดขนาด ID/OD เปรียบเทียบวัสดุยาง 5 กลุ่ม มาตรฐาน ISO/SAE/JIS/AS568 และศูนย์รวมผลิตภัณฑ์ยางสำหรับยานยนต์ อุตสาหกรรม และงานรับเหมา">
+  <meta property="og:image" content="images/storefront.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MC Rubber — ศูนย์รวมความรู้และผลิตภัณฑ์ยาง | One Stop Rubber Solution">
+  <meta name="twitter:description" content="คลังความรู้เรื่องยาง คู่มือเลือกวัสดุและสเปก ID/OD พร้อมหน้าร้านแจ้งวัฒนะ บางเขน และ LINE @610leywa">
+  <meta name="twitter:image" content="images/storefront.jpg">
 
-/* ─── NAV ─── */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  background: rgba(26,26,46,0.96);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(200,169,81,0.2);
-}
-.nav-inner {
-  max-width: 1140px; margin: 0 auto;
-  padding: 0 24px;
-  display: flex; align-items: center; justify-content: space-between;
-  height: 60px;
-}
-.logo {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-weight: 700; font-size: 1.4rem;
-  color: var(--white); letter-spacing: 0.04em;
-}
-.logo span { color: var(--amber); }
-.nav-links {
-  display: flex; gap: 28px; list-style: none;
-}
-.nav-links a {
-  color: rgba(255,255,255,0.75); text-decoration: none;
-  font-size: 0.875rem; font-weight: 500; letter-spacing: 0.02em;
-  transition: color 0.2s;
-}
-.nav-links a:hover { color: var(--white); }
-.nav-cta {
-  background: var(--blue); color: var(--white);
-  padding: 8px 20px; border-radius: 2px;
-  font-size: 0.875rem; font-weight: 600;
-  text-decoration: none; letter-spacing: 0.03em;
-  transition: background 0.2s;
-}
-.nav-cta:hover { background: var(--blue-dark); }
+  <!-- Google Fonts: IBM Plex Sans Thai + Barlow Condensed -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap">
 
-/* ─── HERO ─── */
-.hero {
-  background: var(--navy);
-  padding: 130px 24px 80px;
-  min-height: 90vh;
-  display: flex; align-items: center;
-  position: relative; overflow: hidden;
-}
-.hero::before {
-  content: '';
-  position: absolute; inset: 0;
-  background:
-    repeating-linear-gradient(
-      90deg,
-      rgba(200,169,81,0.04) 0px,
-      rgba(200,169,81,0.04) 1px,
-      transparent 1px,
-      transparent 80px
-    ),
-    repeating-linear-gradient(
-      0deg,
-      rgba(200,169,81,0.04) 0px,
-      rgba(200,169,81,0.04) 1px,
-      transparent 1px,
-      transparent 80px
-    );
-}
-.hero-inner {
-  max-width: 1140px; margin: 0 auto; width: 100%;
-  position: relative; z-index: 1;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
-}
-.hero-tag {
-  display: inline-block;
-  font-family: 'IBM Plex Sans', sans-serif;
-  font-size: 0.8rem; font-weight: 500;
-  color: var(--amber); letter-spacing: 0.12em;
-  border: 1px solid rgba(200,169,81,0.4);
-  padding: 5px 12px; margin-bottom: 16px;
-}
-.hero h1 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(2.8rem, 6vw, 4.5rem);
-  font-weight: 700; line-height: 1.05;
-  color: var(--white); margin-bottom: 20px;
-}
-.hero h1 em {
-  color: var(--blue-bright); font-style: normal;
-  display: block;
-}
-.hero-desc {
-  color: rgba(255,255,255,0.65);
-  font-size: 1.05rem; line-height: 1.7;
-  max-width: 480px; margin-bottom: 36px;
-}
-.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
-.btn-primary {
-  background: var(--blue); color: var(--white);
-  padding: 14px 28px; border-radius: 2px;
-  font-weight: 600; font-size: 0.95rem;
-  text-decoration: none; letter-spacing: 0.03em;
-  transition: background 0.2s;
-}
-.btn-primary:hover { background: var(--blue-dark); }
-.btn-outline {
-  border: 1px solid rgba(255,255,255,0.35); color: var(--white);
-  padding: 14px 28px; border-radius: 2px;
-  font-weight: 500; font-size: 0.95rem;
-  text-decoration: none; letter-spacing: 0.03em;
-  transition: border-color 0.2s, color 0.2s;
-}
-.btn-outline:hover { border-color: var(--amber); color: var(--amber); }
+  <!-- Stylesheet (Light Editorial Knowledge Portal) -->
+  <link rel="stylesheet" href="styles/main.css">
 
-/* Hero visual */
-.hero-visual {
-  display: flex; flex-direction: column; gap: 14px;
-}
-.hero-storefront {
-  position: relative;
-  border: 1px solid rgba(200,169,81,0.4);
-  border-radius: 4px;
-  overflow: hidden;
-  box-shadow: 0 20px 45px rgba(0,0,0,0.45);
-  background: var(--navy-mid);
-}
-.hero-storefront img {
-  width: 100%;
-  height: 270px;
-  object-fit: cover;
-  object-position: top;
-  display: block;
-  transition: transform 0.4s ease;
-}
-.hero-storefront:hover img {
-  transform: scale(1.03);
-}
-.hero-storefront-caption {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  padding: 14px 18px;
-  background: linear-gradient(to top, rgba(26,26,46,0.95) 0%, rgba(26,26,46,0.7) 65%, transparent 100%);
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-}
-.hero-storefront-caption .shop-title {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.15rem; font-weight: 700; color: var(--amber);
-  letter-spacing: 0.04em;
-}
-.hero-storefront-caption .shop-sub {
-  font-size: 0.78rem; color: rgba(255,255,255,0.85);
-}
-.spec-grid-hero {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-.spec-block {
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(200,169,81,0.15);
-  border-left: 3px solid var(--amber);
-  padding: 13px 16px;
-}
-.spec-block .spec-label {
-  font-size: 0.68rem; font-weight: 600; color: var(--amber);
-  letter-spacing: 0.1em; margin-bottom: 3px;
-}
-.spec-block .spec-val {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.15rem; font-weight: 600; color: var(--white);
-}
-.spec-block .spec-sub {
-  font-size: 0.75rem; color: rgba(255,255,255,0.5); margin-top: 2px;
-}
-
-/* Stats strip */
-.hero-stats {
-  display: flex; gap: 32px; margin-top: 40px;
-  padding-top: 32px;
-  border-top: 1px solid rgba(255,255,255,0.1);
-}
-.hero-stat .num {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 2rem; font-weight: 700; color: var(--amber);
-  line-height: 1;
-}
-.hero-stat .label {
-  font-size: 0.78rem; color: rgba(255,255,255,0.5);
-  margin-top: 4px; line-height: 1.4;
-}
-
-/* ─── PRODUCT CATEGORIES ─── */
-.section { padding: 80px 24px; }
-.section-inner { max-width: 1140px; margin: 0 auto; }
-.section-header { margin-bottom: 48px; }
-.section-kicker {
-  font-size: 0.78rem; font-weight: 600; color: var(--blue);
-  letter-spacing: 0.1em; margin-bottom: 10px;
-}
-.section-title {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(1.8rem, 4vw, 2.8rem);
-  font-weight: 700; color: var(--navy); line-height: 1.1;
-}
-.section-desc {
-  font-size: 1rem; color: var(--mid); line-height: 1.7;
-  max-width: 560px; margin-top: 12px;
-}
-
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 2px;
-}
-.product-item {
-  background: var(--white);
-  padding: 28px 24px;
-  border-bottom: 3px solid transparent;
-  transition: border-color 0.2s, transform 0.2s;
-  cursor: default;
-}
-.product-item:hover { border-bottom-color: var(--blue); transform: translateY(-2px); }
-.product-icon {
-  width: 44px; height: 44px; margin-bottom: 16px;
-  display: flex; align-items: center; justify-content: center;
-  background: rgba(37,99,235,0.08);
-  border-radius: 0;
-}
-.product-icon svg { width: 24px; height: 24px; }
-.product-name {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.2rem; font-weight: 700; color: var(--navy);
-  margin-bottom: 8px;
-}
-.product-desc {
-  font-size: 0.85rem; color: var(--mid); line-height: 1.6;
-}
-.product-materials {
-  margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px;
-}
-.mat-tag {
-  font-size: 0.7rem; font-weight: 500;
-  background: rgba(26,26,46,0.07);
-  color: var(--navy); padding: 3px 8px;
-  letter-spacing: 0.05em;
-}
-
-/* ─── INDUSTRIES ─── */
-.industries { background: var(--navy); }
-.industries .section-title { color: var(--white); }
-.industries .section-desc { color: rgba(255,255,255,0.55); }
-.industries .section-kicker { color: var(--amber); }
-
-.industry-list {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
-  margin-top: 48px;
-}
-.industry-card {
-  padding: 32px 28px;
-  border-left: 2px solid rgba(200,169,81,0.2);
-  transition: border-color 0.2s;
-}
-.industry-card:hover { border-left-color: var(--amber); }
-.industry-num {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 2.5rem; font-weight: 700;
-  color: rgba(200,169,81,0.25); line-height: 1;
-  margin-bottom: 12px;
-}
-.industry-name {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.3rem; font-weight: 700; color: var(--white);
-  margin-bottom: 10px;
-}
-.industry-desc {
-  font-size: 0.85rem; color: rgba(255,255,255,0.5); line-height: 1.65;
-}
-
-/* ─── WHY US ─── */
-.why-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 0;
-}
-.why-item {
-  padding: 40px 36px;
-  border-right: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.why-item:nth-child(2n) { border-right: none; }
-.why-item:nth-last-child(-n+2) { border-bottom: none; }
-.why-num {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 3rem; font-weight: 700;
-  color: rgba(37,99,235,0.14); line-height: 1; margin-bottom: 12px;
-}
-.why-title {
-  font-weight: 600; font-size: 1rem; color: var(--navy); margin-bottom: 8px;
-}
-.why-desc {
-  font-size: 0.875rem; color: var(--mid); line-height: 1.7;
-}
-.why-box {
-  background: var(--white);
-  border: 1px solid var(--line);
-}
-
-/* ─── CONTACT / CTA STRIP ─── */
-.cta-strip {
-  background: var(--blue);
-  padding: 60px 24px;
-}
-.cta-inner {
-  max-width: 1140px; margin: 0 auto;
-  display: flex; align-items: center; justify-content: space-between; gap: 32px;
-  flex-wrap: wrap;
-}
-.cta-text { color: var(--white); }
-.cta-text h2 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; margin-bottom: 6px;
-}
-.cta-text p {
-  font-size: 0.95rem; opacity: 0.85; line-height: 1.6;
-}
-.cta-contacts { display: flex; gap: 16px; flex-wrap: wrap; }
-.contact-btn {
-  display: flex; align-items: center; gap: 10px;
-  background: rgba(255,255,255,0.15);
-  border: 1px solid rgba(255,255,255,0.3);
-  color: var(--white); padding: 12px 20px;
-  text-decoration: none; font-weight: 500; font-size: 0.9rem;
-  transition: background 0.2s;
-}
-.contact-btn:hover { background: rgba(255,255,255,0.25); }
-.contact-btn.primary-contact {
-  background: var(--white); color: var(--blue);
-}
-.contact-btn.primary-contact:hover { background: var(--offwhite); }
-
-/* ─── FOOTER ─── */
-footer {
-  background: var(--charcoal);
-  padding: 48px 24px 32px;
-  color: rgba(255,255,255,0.5);
-}
-.footer-inner {
-  max-width: 1140px; margin: 0 auto;
-  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;
-  margin-bottom: 40px;
-}
-.footer-logo {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.4rem; font-weight: 700;
-  color: var(--white); margin-bottom: 12px;
-}
-.footer-logo span { color: var(--amber); }
-.footer-about { font-size: 0.85rem; line-height: 1.7; max-width: 280px; }
-.footer-col h4 {
-  font-size: 0.8rem; font-weight: 600; color: var(--white);
-  letter-spacing: 0.08em; margin-bottom: 16px;
-}
-.footer-col ul { list-style: none; }
-.footer-col ul li { margin-bottom: 10px; }
-.footer-col a {
-  color: rgba(255,255,255,0.5); text-decoration: none;
-  font-size: 0.85rem; transition: color 0.2s;
-  display: inline-flex; align-items: center; gap: 8px;
-}
-.footer-col a svg { width: 15px; height: 15px; flex-shrink: 0; opacity: 0.8; transition: opacity 0.2s; }
-.footer-col a:hover { color: var(--white); }
-.footer-col a:hover svg { opacity: 1; }
-.footer-bottom {
-  max-width: 1140px; margin: 0 auto;
-  padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1);
-  display: flex; justify-content: space-between; align-items: center;
-  flex-wrap: wrap; gap: 12px;
-}
-.footer-bottom p { font-size: 0.78rem; }
-.channels { display: flex; gap: 10px; flex-wrap: wrap; }
-.channel-badge {
-  display: inline-flex; align-items: center; gap: 6px;
-  font-size: 0.72rem; font-weight: 500;
-  background: rgba(255,255,255,0.08);
-  color: rgba(255,255,255,0.65);
-  padding: 5px 11px; letter-spacing: 0.05em;
-  text-decoration: none; transition: background 0.2s, color 0.2s;
-}
-.channel-badge svg { width: 13px; height: 13px; flex-shrink: 0; }
-.channel-badge:hover {
-  background: rgba(255,255,255,0.18);
-  color: var(--white);
-}
-
-/* ─── MASCOT TEAM SECTION ─── */
-.mascots-section {
-  background: var(--offwhite);
-  border-top: 1px solid var(--line);
-}
-.mascot-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-.mascot-card {
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-top: 4px solid var(--navy);
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-.mascot-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(26,26,46,0.1);
-}
-.mascot-card.foxxy { border-top-color: #2563EB; }
-.mascot-card.hookie { border-top-color: #EA580C; }
-.mascot-card.capi { border-top-color: #16A34A; }
-
-.mascot-img-wrap {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  overflow: hidden;
-  background: var(--navy);
-}
-.mascot-img-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.35s ease;
-}
-.mascot-card:hover .mascot-img-wrap img {
-  transform: scale(1.04);
-}
-.mascot-role-badge {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  padding: 5px 12px;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--white);
-  text-transform: uppercase;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-}
-.mascot-card.foxxy .mascot-role-badge { background: #2563EB; }
-.mascot-card.hookie .mascot-role-badge { background: #EA580C; }
-.mascot-card.capi .mascot-role-badge { background: #16A34A; }
-
-.mascot-body {
-  padding: 20px 24px 24px;
-  display: flex;
-  flex-direction: column;
-}
-.mascot-name {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: var(--navy);
-  margin-bottom: 6px;
-}
-.mascot-subtitle {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--mid);
-  line-height: 1.6;
-}
-
-/* ─── RESPONSIVE ─── */
-@media (max-width: 768px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 36px; }
-  .spec-grid-hero { grid-template-columns: 1fr; }
-  .industry-list { grid-template-columns: 1fr; }
-  .mascot-grid { grid-template-columns: 1fr; }
-  .mascot-signature-bar { grid-template-columns: 1fr; }
-  .why-grid { grid-template-columns: 1fr; }
-  .why-item { border-right: none !important; border-bottom: 1px solid var(--line) !important; }
-  .why-item:last-child { border-bottom: none !important; }
-  .footer-inner { grid-template-columns: 1fr; gap: 32px; }
-  .nav-links { display: none; }
-  .hero-stats { flex-wrap: wrap; gap: 20px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
-}
-
-/* ─── SLOGAN ─── */
-.hero-slogan {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-  font-weight: 600;
-  color: var(--amber);
-  letter-spacing: 0.1em;
-  margin-bottom: 20px;
-  display: flex;
-  width: fit-content;
-  align-items: center;
-  gap: 10px;
-}
-.hero-slogan::before,
-.hero-slogan::after {
-  content: '';
-  display: inline-block;
-  width: 28px;
-  height: 2px;
-  background: rgba(200,169,81,0.5);
-}
-.product-img-wrap {
-  width: 100%;
-  height: 160px;
-  overflow: hidden;
-  margin-bottom: 16px;
-  background: #F0F0EB;
-}
-.product-img-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.3s ease;
-}
-.product-item:hover .product-img-wrap img {
-  transform: scale(1.05);
-}
-
-/* ─── QUOTATION FORM ─── */
-.quote-section { background: var(--offwhite); border-top: 1px solid var(--line); }
-.quote-grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;
-}
-.quote-info h3 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 1.8rem; font-weight: 700; color: var(--navy); margin-bottom: 12px;
-}
-.quote-info p { font-size: 0.9rem; color: var(--mid); line-height: 1.7; margin-bottom: 24px; }
-.quote-promise {
-  display: flex; flex-direction: column; gap: 12px;
-}
-.quote-promise-item {
-  display: flex; align-items: flex-start; gap: 12px;
-}
-.promise-icon {
-  width: 32px; height: 32px; flex-shrink: 0;
-  background: rgba(37,99,235,0.08);
-  display: flex; align-items: center; justify-content: center;
-}
-.promise-icon svg { width: 16px; height: 16px; }
-.promise-text strong { display: block; font-size: 0.875rem; color: var(--navy); font-weight: 600; }
-.promise-text span { font-size: 0.8rem; color: var(--mid); }
-
-.quote-form {
-  background: var(--white);
-  border: 1px solid var(--line);
-  padding: 36px;
-}
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.form-group { margin-bottom: 18px; }
-.form-group label {
-  display: block; font-size: 0.8rem; font-weight: 600;
-  color: var(--navy); letter-spacing: 0.05em; margin-bottom: 6px;
-}
-.form-group label span { color: #E53E3E; margin-left: 2px; }
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%; padding: 10px 14px;
-  border: 1px solid var(--line); background: var(--offwhite);
-  font-family: 'IBM Plex Sans', sans-serif; font-size: 0.875rem; color: var(--charcoal);
-  outline: none; transition: border-color 0.2s;
-  border-radius: 0;
-}
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus { border-color: var(--blue); background: var(--white); }
-.form-group textarea { resize: vertical; min-height: 90px; }
-.form-group select { appearance: none; cursor: pointer; }
-.btn-submit {
-  width: 100%; padding: 14px;
-  background: var(--blue); color: var(--white);
-  border: none; cursor: pointer;
-  font-family: 'IBM Plex Sans', sans-serif;
-  font-size: 0.95rem; font-weight: 600; letter-spacing: 0.03em;
-  transition: background 0.2s;
-}
-.btn-submit:hover { background: var(--blue-dark); }
-.btn-submit:disabled { background: var(--mid); cursor: not-allowed; }
-.form-notice { font-size: 0.75rem; color: var(--mid); margin-top: 10px; text-align: center; }
-.form-success {
-  display: none; text-align: center; padding: 24px;
-  background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.3);
-  margin-top: 16px;
-}
-.form-success.show { display: block; }
-.form-success p { color: #065F46; font-weight: 600; font-size: 0.95rem; }
-.form-error {
-  display: none; text-align: center; padding: 12px;
-  background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.3);
-  margin-top: 12px; font-size: 0.85rem; color: #991B1B;
-}
-.form-error.show { display: block; }
-@media (max-width: 768px) {
-  .quote-grid { grid-template-columns: 1fr; gap: 32px; }
-  .form-row { grid-template-columns: 1fr; }
-  .quote-form { padding: 24px; }
-}
-</style>
+  <!-- Structured Data (SEO & GEO: HardwareStore + ItemList + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["HardwareStore", "LocalBusiness"],
+        "@id": "#mc-rubber-business",
+        "name": "MC Rubber (เอ็ม ซี รับเบอร์)",
+        "alternateName": ["M C Rubber", "เอ็ม ซี รับเบอร์", "MC Rubber แจ้งวัฒนะ"],
+        "slogan": "ครบ จบ เรื่องยาง — One Stop Rubber Solution",
+        "description": "ศูนย์รวมความรู้และจำหน่ายผลิตภัณฑ์ยางธุรกิจครอบครัว สำหรับงานยานยนต์ อุตสาหกรรม และงานรับเหมาก่อสร้าง ครอบคลุมวัสดุ EPDM, NBR, Silicone, Viton, NR มาตรฐาน ISO, SAE, JIS, AS568 พร้อมบริการให้คำปรึกษาและตรวจสเปกก่อนสั่งซื้อ",
+        "image": "images/storefront.jpg",
+        "telephone": "+66-2-970-0613",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "76/13 ถนนแจ้งวัฒนะ แขวงอนุสาวรีย์ เขตบางเขน",
+          "addressLocality": "บางเขน",
+          "addressRegion": "กรุงเทพมหานคร",
+          "addressCountry": "TH"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Thailand"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+          }
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+66-2-970-0613",
+            "contactType": "sales",
+            "availableLanguage": ["Thai"]
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "url": "https://lin.ee/ODkqSsG",
+            "identifier": "@610leywa",
+            "availableLanguage": ["Thai"]
+          }
+        ],
+        "knowsAbout": [
+          "EPDM Rubber",
+          "NBR Nitrile Rubber",
+          "Silicone Rubber",
+          "Viton FKM Rubber",
+          "NR Natural Rubber",
+          "ISO Standard",
+          "SAE Standard",
+          "JIS Standard",
+          "AS568 O-Ring Standard",
+          "ID OD CS Rubber Measurement"
+        ],
+        "brand": [
+          { "@type": "Brand", "name": "NCR" },
+          { "@type": "Brand", "name": "TAKARA" },
+          { "@type": "Brand", "name": "LEON" },
+          { "@type": "Brand", "name": "BANDO" },
+          { "@type": "Brand", "name": "3M" },
+          { "@type": "Brand", "name": "DENSO" },
+          { "@type": "Brand", "name": "THE" }
+        ],
+        "sameAs": [
+          "https://lin.ee/ODkqSsG",
+          "https://www.facebook.com/MCRUBBEROffice",
+          "https://www.instagram.com/mc_rubber_14/?hl=en",
+          "https://www.tiktok.com/@nbg_cor",
+          "https://www.youtube.com/channel/UCjUO_mTBxJQTuU7iNXa4CYg",
+          "https://shopee.co.th/gapgab?categoryId=100636&entryPoint=ShopByPDP&itemId=57170034542",
+          "https://www.lazada.co.th/shop/nbg-corporate/?spm=a2o4m.pdp_revamp.seller.1.75f82230OE9Nxb&itemId=16340491312&channelSource=pdp"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "#product-directory",
+        "name": "หมวดหมู่ผลิตภัณฑ์ยาง MC Rubber",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "ท่อยาง (Rubber Hose)" },
+          { "@type": "ListItem", "position": 2, "name": "ซีลยางประตู (Door Seal)" },
+          { "@type": "ListItem", "position": 3, "name": "โอริง (O-Ring & Gasket)" },
+          { "@type": "ListItem", "position": 4, "name": "แผ่นยาง (Rubber Sheet & Sponge)" },
+          { "@type": "ListItem", "position": 5, "name": "ลูกยาง (Molded Rubber & Parts)" },
+          { "@type": "ListItem", "position": 6, "name": "ข้อต่อลม & ฟิตติ้ง (Pneumatic Fittings)" },
+          { "@type": "ListItem", "position": 7, "name": "สายพาน (Belt & Conveyor)" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "#technical-faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ไม่รู้ชื่อรุ่นหรือรหัสสินค้ายางที่ต้องการ ต้องเริ่มต้นอย่างไร?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "สามารถถ่ายรูปชิ้นงานเดิมวางเทียบกับไม้บรรทัดหรือเวอร์เนียร์ แล้วบอกลักษณะงาน (เช่น โดนน้ำ น้ำมัน ลม หรือความร้อน) ส่งมาให้ทีมงานช่วยแกะประเภทและเทียบสเปกเบื้องต้นทาง LINE @610leywa ได้เลยครับ"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "สามารถส่งรูปชิ้นงานเพื่อช่วยเทียบขนาด ID / OD หรือหน้าตัดก่อนสั่งได้ไหม?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ได้ครับ เราแนะนำให้ส่งรูปถ่ายพร้อมค่าที่วัดได้ (ID, OD, ความหนา หรือความโตเส้น CS) ให้ทีมช่วยตรวจทานก่อนสั่งซื้อ เพื่อลดโอกาสซื้อผิดขนาด โดยเราจะยืนยันสเปกกับลูกค้าก่อนเปิดออเดอร์ทุกครั้ง"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "งานแบบไหนควรเลือก EPDM และงานแบบไหนควรเลือก NBR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EPDM เด่นด้านทนน้ำ น้ำร้อน ไอน้ำ แดดฝน และโอโซน จึงเหมาะกับท่อยางหม้อน้ำและยางขอบประตู แต่ไม่แนะนำให้โดนน้ำมันปิโตรเลียม ส่วน NBR เด่นด้านทนน้ำมันเครื่อง น้ำมันไฮดรอลิก และเชื้อเพลิง จึงเหมาะกับโอริงไฮดรอลิกและท่อยางน้ำมัน ทั้งนี้ควรยืนยันสารสัมผัสและอุณหภูมิหน้างานจริงก่อนสั่งซื้อ"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ลูกค้าองค์กร (B2B) หรือผู้รับเหมา สามารถขอใบเสนอราคาและใบกำกับภาษีได้ไหม?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ได้ครับ MC Rubber รองรับการจัดทำใบเสนอราคาอย่างเป็นทางการ ออกใบกำกับภาษีเต็มรูปแบบ และจัดเตรียมข้อมูลกลุ่มวัสดุ/มาตรฐานอ้างอิง (ISO, SAE, JIS, AS568) เพื่อประกอบการจัดซื้อสำหรับโรงงานและงานโครงการ"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "MC Rubber มีหน้าร้านอยู่ที่ไหน และจัดส่งสินค้าอย่างไร?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "เรามีหน้าร้านหลัก 1 สาขา ตั้งอยู่ที่ 76/13 ถนนแจ้งวัฒนะ บางเขน กรุงเทพฯ เปิดทำการวันจันทร์–เสาร์ โทร 02-9700-613 สามารถนำตัวอย่างชิ้นงานมาเทียบที่ร้าน หรือสั่งซื้อผ่าน LINE @610leywa, Shopee, Lazada, TikTok Shop พร้อมจัดส่งทั่วประเทศ"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "หากเป็นอะไหล่ยางเฉพาะทางหรือรุ่นที่หายาก ทางร้านช่วยค้นหาได้หรือไม่?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ทีมงานยินดีช่วยตรวจสอบสต็อก เทียบมาตรฐาน หรือแนะนำทางเลือกทดแทนที่ใกล้เคียงพร้อมอธิบายข้อจำกัดอย่างตรงไปตรงมา เพื่อให้คุณได้แนวทางที่ใช้งานได้จริงครับ"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a href="#main-content" class="sr-only">ข้ามไปยังเนื้อหาหลัก</a>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-inner">
-    <div class="logo">MC <span>RUBBER</span></div>
-    <ul class="nav-links">
-      <li><a href="#products">สินค้า</a></li>
-      <li><a href="#industries">อุตสาหกรรม</a></li>
-      <li><a href="#why">ทำไมต้องเรา</a></li>
-      <li><a href="#mascots">ทีมมาสคอต</a></li>
-      <li><a href="#contact">ติดต่อ</a></li>
-    </ul>
-    <a href="#quotation" class="nav-cta">ขอใบเสนอราคา</a>
-  </div>
-</nav>
+  <!-- EDITORIAL HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="MC Rubber หน้าแรก">
+        <span class="brand-logo__mark">MC <span>RUBBER</span></span>
+        <span class="brand-logo__sub">เอ็ม ซี รับเบอร์ · คลังความรู้เรื่องยาง</span>
+      </a>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-content">
-      <div class="hero-tag">ยางอุตสาหกรรมครบวงจร · ONE STOP RUBBER SOLUTION</div>
-      <p class="hero-slogan">ครบ จบ เรื่องยาง ที่ M C Rubber</p>
-      <h1>
-        ยางที่ใช่<br>
-        <em>สำหรับงานที่หนัก</em>
-      </h1>
-      <p class="hero-desc">
-        MC Rubber จัดหาผลิตภัณฑ์ยางสำหรับอุตสาหกรรม ยานยนต์ และงานรับเหมา
-        ทั้งมาตรฐาน ISO, SAE, JIS สต็อกพร้อมส่ง ราคาส่ง บริการตัดขนาดตามสั่ง
-      </p>
-      <div class="hero-actions">
-        <a href="#products" class="btn-primary">ดูสินค้าทั้งหมด</a>
-        <a href="#contact" class="btn-outline">ขอใบเสนอราคา</a>
+      <nav class="site-nav" id="site-nav" aria-label="เมนูหลัก">
+        <a href="#knowledge" class="nav-link">คลังความรู้</a>
+        <a href="shop.html" class="nav-link">ร้านค้าออนไลน์</a>
+        <a href="#products" class="nav-link">หมวดสินค้า</a>
+        <a href="#materials" class="nav-link">คู่มือวัสดุ &amp; สเปก</a>
+        <a href="#faq" class="nav-link">คำถามที่พบบ่อย</a>
+        <a href="#contact-hub" class="nav-link">ช่องทางติดต่อ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="landing.html#quotation" class="btn btn--primary btn--sm">ขอใบเสนอราคา</a>
       </div>
-      <div class="hero-stats">
-        <div class="hero-stat">
-          <div class="num">500+</div>
-          <div class="label">SKU พร้อม<br>ในสต็อก</div>
-        </div>
-        <div class="hero-stat">
-          <div class="num">3</div>
-          <div class="label">สาขา<br>กรุงเทพฯ</div>
-        </div>
-        <div class="hero-stat">
-          <div class="num">B2B</div>
-          <div class="label">รับออเดอร์<br>จำนวนมาก</div>
-        </div>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="เปิดเมนูนำทาง">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="เมนูบนมือถือ">
+      <div class="mobile-drawer__header">
+        <span class="brand-logo__mark">MC <span>RUBBER</span></span>
+        <button type="button" class="mobile-drawer__close" id="nav-close" data-close-drawer aria-label="ปิดเมนู">&times;</button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="เมนูหลักบนมือถือ">
+        <a href="shop.html" class="mobile-nav-link">ร้านค้าออนไลน์ (MC Rubber Shop)</a>
+        <a href="#knowledge" class="mobile-nav-link">คลังความรู้เรื่องยาง</a>
+        <a href="#products" class="mobile-nav-link">หมวดสินค้า &amp; กลุ่มงาน</a>
+        <a href="#materials" class="mobile-nav-link">คู่มือวัสดุ &amp; มาตรฐาน</a>
+        <a href="#finder" class="mobile-nav-link">เครื่องมือช่วยเลือกวัสดุ</a>
+        <a href="#faq" class="mobile-nav-link">คำถามที่พบบ่อย (FAQ)</a>
+        <a href="#contact-hub" class="mobile-nav-link">หน้าร้าน &amp; ช่องทางติดต่อ</a>
+      </nav>
+      <div class="mobile-drawer__actions">
+        <a href="landing.html#quotation" class="btn btn--primary btn--full">ไปหน้าขอใบเสนอราคา</a>
+        <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="btn btn--line btn--full">สอบถามทาง LINE @610leywa</a>
       </div>
     </div>
+  </div>
 
-    <div class="hero-visual">
-      <div class="hero-storefront">
-        <img src="images/storefront.jpg" alt="หน้าร้าน เอ็ม ซี รับเบอร์ (MC Rubber)">
-        <div class="hero-storefront-caption">
+  <main id="main-content">
+
+    <!-- 1. LIGHT EDITORIAL HERO -->
+    <section class="editorial-hero" id="top">
+      <div class="container editorial-hero__inner">
+        <div class="editorial-hero__header">
+          <div class="editorial-hero__kicker">MC RUBBER KNOWLEDGE HUB · ONE STOP RUBBER SOLUTION</div>
+          <h1 class="editorial-hero__title">ศูนย์รวมความรู้และผลิตภัณฑ์ยาง — <span>ครบ จบ เรื่องยาง</span></h1>
+          <p class="editorial-hero__lead">
+            เรียนรู้วิธีวัดขนาด <strong>ID / OD / CS</strong> เปรียบเทียบคุณสมบัติวัสดุยาง 5 กลุ่มหลัก (<strong>EPDM, NBR, Silicone, Viton, NR</strong>)
+            และทำความเข้าใจมาตรฐาน <strong>ISO · SAE · JIS · AS568</strong> เพื่อช่วยให้คุณเลือกผลิตภัณฑ์ยางได้ตรงกับหน้างานอย่างมั่นใจ
+          </p>
+        </div>
+
+        <!-- Interactive Knowledge & Spec Search Bar -->
+        <div class="knowledge-search-box" role="search" aria-label="ค้นหาบทความ วัสดุ หรือหมวดสินค้า">
+          <div class="knowledge-search__field">
+            <svg class="knowledge-search__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              id="knowledge-search"
+              class="knowledge-search__input"
+              placeholder="ค้นหาบทความ คู่มือวัสดุ หรือสเปก เช่น ID/OD, EPDM, NBR, AS568, สายลม PU..."
+              autocomplete="off"
+              aria-label="ค้นหาบทความและสเปกยาง">
+            <button type="button" id="knowledge-search-clear" class="knowledge-search__clear" hidden aria-label="ล้างคำค้นหา">&times;</button>
+          </div>
+          <div class="quick-topic-chips" aria-label="หัวข้อยอดนิยม">
+            <span class="quick-topic-chips__label">ค้นหายอดนิยม:</span>
+            <button type="button" class="topic-chip" data-quick-search="ID/OD">วิธีวัด ID/OD</button>
+            <button type="button" class="topic-chip" data-quick-search="EPDM">EPDM vs NBR</button>
+            <button type="button" class="topic-chip" data-quick-search="AS568">มาตรฐาน AS568 / JIS</button>
+            <button type="button" class="topic-chip" data-quick-search="สายลม">สายลม PU / PE / Nylon</button>
+            <button type="button" class="topic-chip" data-quick-search="โอริง">โอริง &amp; ซีลยาง</button>
+          </div>
+          <div class="knowledge-search__status" id="knowledge-search-status" aria-live="polite"></div>
+        </div>
+
+        <!-- 3 Editorial Jump-Cards -->
+        <div class="hero-jump-grid">
+          <a href="#knowledge" class="jump-card" data-open-article="id-od-guide">
+            <span class="jump-card__num">01 · SIZING GUIDE</span>
+            <h2 class="jump-card__title">คู่มือวัดขนาด ID / OD / CS</h2>
+            <p class="jump-card__desc">วิธีวัดท่อยาง โอริง และตารางเทียบหน่วยหุน–นิ้ว–มิลลิเมตร ลดโอกาสซื้อผิดขนาด</p>
+            <span class="jump-card__link">เปิดคู่มือการวัด →</span>
+          </a>
+
+          <a href="#materials" class="jump-card">
+            <span class="jump-card__num">02 · MATERIALS MATRIX</span>
+            <h2 class="jump-card__title">เปรียบเทียบวัสดุยาง 5 กลุ่ม</h2>
+            <p class="jump-card__desc">สรุปจุดเด่น EPDM, NBR, Silicone, Viton, NR ช่วงอุณหภูมิ และการทนน้ำมัน/แดดฝน</p>
+            <span class="jump-card__link">ดูตารางเปรียบเทียบ →</span>
+          </a>
+
+          <a href="#contact-hub" class="jump-card">
+            <span class="jump-card__num">03 · CONTACT DIRECTORY</span>
+            <h2 class="jump-card__title">หน้าร้าน &amp; ช่องทางติดต่อ</h2>
+            <p class="jump-card__desc">76/13 ถนนแจ้งวัฒนะ บางเขน · LINE @610leywa · โทร 02-9700-613 · Marketplace</p>
+            <span class="jump-card__link">ดูช่องทางทั้งหมด →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. RUBBER KNOWLEDGE BASE & ARTICLES -->
+    <section class="section" id="knowledge">
+      <div class="container">
+        <div class="section-header section-header--split">
           <div>
-            <div class="shop-title">เอ็ม ซี รับเบอร์ (MC RUBBER)</div>
-            <div class="shop-sub">One Stop Rubber Solution — ครบ จบ เรื่องยาง</div>
+            <div class="section-kicker">TECHNICAL KNOWLEDGE BASE · คลังความรู้เรื่องยาง</div>
+            <h2 class="section-title">บทความคู่มือเลือกและวัดสเปกผลิตภัณฑ์ยาง</h2>
+            <p class="section-desc">
+              สรุปความรู้จากการใช้งานจริงในภาษาที่เข้าใจง่าย สำหรับช่างซ่อมรถ ฝ่ายจัดซื้อ วิศวกร ผู้รับเหมา และผู้ใช้งาน DIY
+            </p>
+          </div>
+          <div class="knowledge-filter-bar" role="group" aria-label="กรองบทความตามหมวดความรู้">
+            <button type="button" class="filter-btn is-active" data-knowledge-filter="all" aria-pressed="true">ทั้งหมด (4)</button>
+            <button type="button" class="filter-btn" data-knowledge-filter="sizing" aria-pressed="false">การวัดขนาด</button>
+            <button type="button" class="filter-btn" data-knowledge-filter="materials" aria-pressed="false">เลือกวัสดุ</button>
+            <button type="button" class="filter-btn" data-knowledge-filter="standards" aria-pressed="false">มาตรฐาน</button>
+            <button type="button" class="filter-btn" data-knowledge-filter="applications" aria-pressed="false">การใช้งาน</button>
           </div>
         </div>
-      </div>
-      <div class="spec-grid-hero">
-        <div class="spec-block">
-          <div class="spec-label">MATERIAL GRADE</div>
-          <div class="spec-val">EPDM · NBR · Silicone · Viton</div>
-          <div class="spec-sub">ครบทุก compound สำหรับงานที่แตกต่าง</div>
-        </div>
-        <div class="spec-block">
-          <div class="spec-label">STANDARD COMPLIANCE</div>
-          <div class="spec-val">ISO · SAE · JIS · AS568</div>
-          <div class="spec-sub">มาตรฐานสากลและญี่ปุ่น</div>
-        </div>
-        <div class="spec-block">
-          <div class="spec-label">OPERATING RANGE</div>
-          <div class="spec-val">−60°C ถึง +300°C</div>
-          <div class="spec-sub">ครอบคลุมงานอุณหภูมิสูง-ต่ำ</div>
-        </div>
-        <div class="spec-block">
-          <div class="spec-label">SERVICE</div>
-          <div class="spec-val">ตัดขนาด · ส่งด่วน · ราคาส่ง</div>
-          <div class="spec-sub">บริการครบ ไม่ต้องสั่งหลายที่</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- PRODUCTS -->
-<section class="section" id="products">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-kicker">PRODUCT RANGE</div>
-      <h2 class="section-title">สินค้าในกลุ่มของเรา</h2>
-      <p class="section-desc">ยางสำหรับทุกแอปพลิเคชัน ตั้งแต่งานซ่อมบำรุงถึงงานวิศวกรรมเฉพาะทาง</p>
-    </div>
+        <div class="empty-state" id="knowledge-empty" hidden>
+          <p>ไม่พบบทความที่ตรงกับคำค้นหาที่คุณกรอก ลองเลือกดูบทความทั้งหมดหรือทักสอบถามทีมงานทาง LINE <strong>@610leywa</strong> ได้ครับ</p>
+          <button type="button" class="btn btn--secondary btn--sm" id="knowledge-reset-btn">แสดงบทความทั้งหมด</button>
+        </div>
 
-    <div class="product-grid">
+        <div class="article-grid" id="knowledge-grid">
+          <!-- Article 1: ID / OD / CS Sizing Guide -->
+          <article
+            class="article-card reveal"
+            data-article-id="id-od-guide"
+            data-topic="sizing"
+            data-keywords="ID OD CS วัดขนาด สายยาง ท่อยาง โอริง หุน นิ้ว มิลลิเมตร เวอร์เนียร์ ไม้บรรทัด">
+            <div class="article-card__meta">
+              <span class="topic-badge">การวัดขนาด</span>
+              <span class="read-time">อ่าน 4 นาที · มีตารางเทียบหุน/มม.</span>
+            </div>
+            <h3 class="article-card__title">วิธีวัดขนาดสายยางและโอริง (ID / OD / CS) ให้แม่นยำก่อนสั่งซื้อ</h3>
+            <p class="article-card__summary">
+              ทำความเข้าใจความแตกต่างระหว่างรูใน (ID) วงนอก (OD) ความหนาผนัง (Wall) และความโตเส้นโอริง (CS)
+              พร้อมจุดที่มักวัดพลาดบ่อยเมื่อใช้ไม้บรรทัดเทียบหน่วยหุนและมิลลิเมตร
+            </p>
+            <div class="article-card__takeaway">
+              <strong>สรุปสั้น:</strong> สายยางให้ยึด <strong>ID (รูใน)</strong> เป็นหลัก ส่วนสายลมนิวเมติก (PU/PE/Nylon) ให้ยึด <strong>OD (วงนอก)</strong> เพื่อให้สวมข้อต่อ Push-in ได้พอดี
+            </div>
+            <div class="article-card__footer">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-article="id-od-guide">
+                อ่านบทความฉบับเต็ม →
+              </button>
+              <span class="article-card__tag">Sizing &amp; Spec</span>
+            </div>
+          </article>
 
-      <div class="product-item">
-        <div class="product-img-wrap">
-          <img src="images/oring.png" 
-               alt="โอริง (O-Ring) MC Rubber"
-               width="400" height="220"
-               loading="lazy">
-        </div>
-        <div class="product-icon">
-          <svg fill="none" stroke="#2563EB" stroke-width="1.8" viewBox="0 0 24 24">
-            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
-            <circle cx="12" cy="12" r="3"/>
-          </svg>
-        </div>
-        <div class="product-name">โอริง (O-Ring)</div>
-        <div class="product-desc">โอริงมาตรฐาน AS568, JIS, เมตริก สำหรับระบบไฮดรอลิก นิวเมติก และงานซีลทั่วไป</div>
-        <div class="product-materials">
-          <span class="mat-tag">NBR</span>
-          <span class="mat-tag">EPDM</span>
-          <span class="mat-tag">Silicone</span>
-          <span class="mat-tag">Viton</span>
-        </div>
-      </div>
+          <!-- Article 2: Materials Comparison -->
+          <article
+            class="article-card reveal"
+            data-article-id="material-comparison"
+            data-topic="materials"
+            data-keywords="EPDM NBR Silicone Viton FKM NR ยางธรรมชาติ วัสดุ ทนน้ำมัน ทนความร้อน แดดฝน โอโซน เชื้อเพลิง">
+            <div class="article-card__meta">
+              <span class="topic-badge">เลือกวัสดุ</span>
+              <span class="read-time">อ่าน 5 นาที · 5 กลุ่มวัสดุ</span>
+            </div>
+            <h3 class="article-card__title">EPDM vs NBR vs Silicone vs Viton vs NR ต่างกันอย่างไร? คู่มือเลือกวัสดุให้ตรงหน้างาน</h3>
+            <p class="article-card__summary">
+              ทำไมท่อยางบางเส้นบวมเมื่อโดนน้ำมัน และทำไมยางบางชนิดแตกลายงาเมื่อตากแดด
+              คู่มือเปรียบเทียบจุดเด่นและข้อควรระวังของวัสดุยาง 5 กลุ่มหลักก่อนเลือกใช้งาน
+            </p>
+            <div class="article-card__takeaway">
+              <strong>สรุปสั้น:</strong> โดนน้ำ/แดดฝนเลือก <strong>EPDM</strong> · โดนน้ำมัน/เชื้อเพลิงเลือก <strong>NBR</strong> · ร้อนจัดเลือก <strong>Silicone</strong> · ร้อน+น้ำมัน/เคมีเลือก <strong>Viton</strong> · กันกระแทกเลือก <strong>NR</strong>
+            </div>
+            <div class="article-card__footer">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-article="material-comparison">
+                อ่านบทความฉบับเต็ม →
+              </button>
+              <span class="article-card__tag">Compound Guide</span>
+            </div>
+          </article>
 
-      <div class="product-item">
-        <div class="product-img-wrap">
-          <img src="images/hose.png" 
-               alt="ท่อยาง (Rubber Hose) MC Rubber"
-               width="400" height="220"
-               loading="lazy">
-        </div>
-        <div class="product-icon">
-          <svg fill="none" stroke="#2563EB" stroke-width="1.8" viewBox="0 0 24 24">
-            <path d="M3 6h18M3 12h18M3 18h18"/>
-          </svg>
-        </div>
-        <div class="product-name">ท่อยาง (Rubber Hose)</div>
-        <div class="product-desc">ท่อยางแรงดันสูง ท่อลม ท่อน้ำ ท่อน้ำมัน ตัดตามความยาวที่ต้องการ</div>
-        <div class="product-materials">
-          <span class="mat-tag">NBR</span>
-          <span class="mat-tag">EPDM</span>
-          <span class="mat-tag">Braid</span>
-          <span class="mat-tag">Spiral</span>
-        </div>
-      </div>
+          <!-- Article 3: Rubber Standards -->
+          <article
+            class="article-card reveal"
+            data-article-id="rubber-standards"
+            data-topic="standards"
+            data-keywords="ISO SAE JIS AS568 มาตรฐาน โอริง Dash Size P G S เมตริก ท่อยางยานยนต์ จัดซื้อ B2B">
+            <div class="article-card__meta">
+              <span class="topic-badge">มาตรฐาน</span>
+              <span class="read-time">อ่าน 4 นาที · ISO / SAE / JIS / AS568</span>
+            </div>
+            <h3 class="article-card__title">มาตรฐานยางอุตสาหกรรม ISO · SAE · JIS · AS568 ที่ช่างและฝ่ายจัดซื้อควรรู้</h3>
+            <p class="article-card__summary">
+              ไขรหัสมาตรฐานที่พบบ่อยบนใบสเปกและตัวชิ้นงาน ตั้งแต่ Dash Size ของโอริง AS568, ซีรีส์ P/G ของ JIS
+              ไปจนถึงรหัส SAE สำหรับท่อยางยานยนต์ เพื่อให้เทียบอะไหล่ได้ตรงรุ่น
+            </p>
+            <div class="article-card__takeaway">
+              <strong>สรุปสั้น:</strong> รถและเครื่องจักรญี่ปุ่นนิยมใช้ <strong>JIS (P/G/S)</strong> ขณะที่เครื่องจักรยุโรป/อเมริกาพบบ่อยใน <strong>AS568</strong> และ <strong>ISO Metric</strong>
+            </div>
+            <div class="article-card__footer">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-article="rubber-standards">
+                อ่านบทความฉบับเต็ม →
+              </button>
+              <span class="article-card__tag">Standards</span>
+            </div>
+          </article>
 
-      <div class="product-item">
-        <div class="product-img-wrap">
-          <img src="images/rubber-sheet.png" 
-               alt="แผ่นยาง (Rubber Sheet) MC Rubber"
-               width="400" height="220"
-               loading="lazy">
+          <!-- Article 4: Air Hose & Reinforced Hose -->
+          <article
+            class="article-card reveal"
+            data-article-id="air-hose-guide"
+            data-topic="applications"
+            data-keywords="สายลม PU PE Nylon สายเสริมใยผ้า สายเสริมลวด ข้อต่อลม Push-in นิวเมติก อู่รถ โรงงาน แรงดัน">
+            <div class="article-card__meta">
+              <span class="topic-badge">การใช้งาน</span>
+              <span class="read-time">อ่าน 4 นาที · อู่รถ &amp; โรงงาน</span>
+            </div>
+            <h3 class="article-card__title">วิธีเลือกสายลม (PU / PE / Nylon) และสายเสริมใยผ้า/เสริมลวด สำหรับอู่รถและโรงงาน</h3>
+            <p class="article-card__summary">
+              เลือกสายลมอย่างไรไม่ให้พับงอหรือแตกกลางงาน เปรียบเทียบความยืดหยุ่นของสาย PU, PE, ไนลอน
+              และเมื่อไรควรขยับไปใช้ท่อยางเสริมใยผ้าหรือเสริมลวดสำหรับงานแรงดันและดูดส่ง
+            </p>
+            <div class="article-card__takeaway">
+              <strong>สรุปสั้น:</strong> งานปั๊มลม/เครื่องมือลมทั่วไปเลือก <strong>PU</strong> (โค้งงอง่าย) · งานแรงดัน/อุณหภูมิสูงขึ้นเลือก <strong>Nylon</strong> · งานดูดหรือแรงดันหนักเลือก <strong>ท่อเสริมใยผ้า/ลวด</strong>
+            </div>
+            <div class="article-card__footer">
+              <button type="button" class="btn btn--secondary btn--sm" data-open-article="air-hose-guide">
+                อ่านบทความฉบับเต็ม →
+              </button>
+              <span class="article-card__tag">Application</span>
+            </div>
+          </article>
         </div>
-        <div class="product-icon">
-          <svg fill="none" stroke="#2563EB" stroke-width="1.8" viewBox="0 0 24 24">
-            <rect x="3" y="3" width="18" height="18" rx="1"/>
-            <path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>
-          </svg>
-        </div>
-        <div class="product-name">แผ่นยาง (Rubber Sheet)</div>
-        <div class="product-desc">แผ่นยางแผ่นเรียบ ยางลูกฟูก สำหรับกันกระแทก รองพื้น และฉนวน</div>
-        <div class="product-materials">
-          <span class="mat-tag">NR</span>
-          <span class="mat-tag">EPDM</span>
-          <span class="mat-tag">Silicone</span>
-          <span class="mat-tag">SBR</span>
-        </div>
-      </div>
 
-      <div class="product-item">
-        <div class="product-img-wrap">
-          <img src="images/door-seal.png" 
-               alt="ยางซีลประตู (Door Seal) MC Rubber"
-               width="400" height="220"
-               loading="lazy">
-        </div>
-        <div class="product-icon">
-          <svg fill="none" stroke="#2563EB" stroke-width="1.8" viewBox="0 0 24 24">
-            <path d="M4 4h16v16H4z"/>
-            <path d="M4 4l4 4M4 20l4-4M20 4l-4 4M20 20l-4-4"/>
-          </svg>
-        </div>
-        <div class="product-name">ยางซีลประตู (Door Seal)</div>
-        <div class="product-desc">ยางขอบประตู ยางกันเสียง กันฝุ่น สำหรับรถยนต์ ห้องสะอาด และงานก่อสร้าง</div>
-        <div class="product-materials">
-          <span class="mat-tag">EPDM</span>
-          <span class="mat-tag">Hollow</span>
-          <span class="mat-tag">D-Shape</span>
-          <span class="mat-tag">P-Shape</span>
-        </div>
-      </div>
+        <!-- Inline Quick Sizing Visual Reference Strip -->
+        <div class="sizing-ref-strip reveal">
+          <div class="sizing-ref-strip__diagram">
+            <div class="sizing-ref-strip__kicker">QUICK VISUAL REFERENCE · แผนภาพการวัดเบื้องต้น</div>
+            <h3>รู้จัก 3 ค่าหลักก่อนวัดสายยางและโอริง</h3>
+            <div class="spec-diagram" role="img" aria-label="แผนภาพแสดงการวัดขนาด ID เส้นผ่านศูนย์กลางภายใน, OD เส้นผ่านศูนย์กลางภายนอก, และ CS ความหนาผนังหรือความโตเส้นโอริง">
+              <svg viewBox="0 0 380 198" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="380" height="198" rx="6" fill="#141926"/>
+                <circle cx="94" cy="102" r="56" stroke="#C8A951" stroke-width="2" fill="rgba(200,169,81,0.14)"/>
+                <circle cx="94" cy="102" r="32" stroke="#60A5FA" stroke-width="2" fill="#141926"/>
+                <line x1="38" y1="28" x2="150" y2="28" stroke="#C8A951" stroke-width="1.4"/>
+                <line x1="38" y1="24" x2="38" y2="100" stroke="#C8A951" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+                <line x1="150" y1="24" x2="150" y2="100" stroke="#C8A951" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+                <text x="94" y="21" text-anchor="middle" fill="#E5C76B" font-family="Barlow Condensed, sans-serif" font-size="13.5" font-weight="700">OD (วงนอก)</text>
+                <line x1="62" y1="102" x2="126" y2="102" stroke="#60A5FA" stroke-width="1.6"/>
+                <text x="94" y="96" text-anchor="middle" fill="#93C5FD" font-family="Barlow Condensed, sans-serif" font-size="13.5" font-weight="700">ID (รูใน)</text>
+                <line x1="126" y1="126" x2="150" y2="126" stroke="#F8FAFC" stroke-width="1.5"/>
+                <line x1="150" y1="126" x2="180" y2="126" stroke="#F8FAFC" stroke-width="1" stroke-dasharray="2 2"/>
 
-      <div class="product-item">
-        <div class="product-img-wrap">
-          <img src="images/fitting.png" 
-               alt="ข้อต่อลม & ฟิตติ้ง MC Rubber"
-               width="400" height="220"
-               loading="lazy">
-        </div>
-        <div class="product-icon">
-          <svg fill="none" stroke="#2563EB" stroke-width="1.8" viewBox="0 0 24 24">
-            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
-          </svg>
-        </div>
-        <div class="product-name">ข้อต่อลม & ฟิตติ้ง</div>
-        <div class="product-desc">ข้อต่อนิวเมติก วาล์วลม สายลม อุปกรณ์ระบบลมอัดสำหรับงานโรงงาน</div>
-        <div class="product-materials">
-          <span class="mat-tag">Push-in</span>
-          <span class="mat-tag">BSP</span>
-          <span class="mat-tag">NPT</span>
-          <span class="mat-tag">Metric</span>
-        </div>
-      </div>
+                <text x="186" y="48" fill="#E5C76B" font-family="Barlow Condensed, sans-serif" font-size="14" font-weight="700">OD · Outer Diameter</text>
+                <text x="186" y="65" fill="#CBD5E1" font-family="IBM Plex Sans Thai, sans-serif" font-size="11.5">วัดขอบนอกถึงขอบนอก (มม.)</text>
 
-      <div class="product-item">
-        <div class="product-img-wrap">
-          <img src="images/conveyor.png" 
-               alt="สายพานลำเลียง MC Rubber"
-               width="400" height="220"
-               loading="lazy">
-        </div>
-        <div class="product-icon">
-          <svg fill="none" stroke="#2563EB" stroke-width="1.8" viewBox="0 0 24 24">
-            <path d="M5 3h14l1 4H4L5 3z"/>
-            <path d="M4 7l2 14h12l2-14"/>
-            <path d="M9 11v6M15 11v6"/>
-          </svg>
-        </div>
-        <div class="product-name">สายพานลำเลียง</div>
-        <div class="product-desc">Conveyor Belt สำหรับงานอุตสาหกรรม อาหาร เหมือง และโรงงานทั่วไป</div>
-        <div class="product-materials">
-          <span class="mat-tag">EP</span>
-          <span class="mat-tag">Steel Cord</span>
-          <span class="mat-tag">PVC</span>
-          <span class="mat-tag">Food Grade</span>
-        </div>
-      </div>
+                <text x="186" y="94" fill="#93C5FD" font-family="Barlow Condensed, sans-serif" font-size="14" font-weight="700">ID · Inner Diameter</text>
+                <text x="186" y="111" fill="#CBD5E1" font-family="IBM Plex Sans Thai, sans-serif" font-size="11.5">วัดรูด้านในสำคัญที่สุดสำหรับสายยาง</text>
 
-    </div>
-  </div>
-</section>
-
-<!-- INDUSTRIES -->
-<section class="section industries" id="industries">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-kicker">INDUSTRIES SERVED</div>
-      <h2 class="section-title">ยางที่เหมาะกับทุกอุตสาหกรรม</h2>
-      <p class="section-desc">ประสบการณ์จัดหาชิ้นส่วนยางให้กับหลากหลายอุตสาหกรรมทั่วประเทศ</p>
-    </div>
-
-    <div class="industry-list">
-      <div class="industry-card">
-        <div class="industry-num">01</div>
-        <div class="industry-name">ยานยนต์ & ซ่อมบำรุง</div>
-        <div class="industry-desc">โอริง ซีล ท่อยาง ยางกันสะเทือน สำหรับรถยนต์ รถบรรทุก และงานอู่ทั่วไป</div>
-      </div>
-      <div class="industry-card">
-        <div class="industry-num">02</div>
-        <div class="industry-name">โรงงานอุตสาหกรรม</div>
-        <div class="industry-desc">ระบบไฮดรอลิก นิวเมติก ท่อลม สายพาน วัสดุกันสึกหรอในกระบวนการผลิต</div>
-      </div>
-      <div class="industry-card">
-        <div class="industry-num">03</div>
-        <div class="industry-name">งานก่อสร้าง & รับเหมา</div>
-        <div class="industry-desc">ยางประตู ยางกันน้ำ แผ่นยางรองพื้น วัสดุซีลสำหรับงานก่อสร้างและโครงสร้าง</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- WHY US -->
-<section class="section" id="why" style="background: var(--white);">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-kicker">WHY MC RUBBER</div>
-      <h2 class="section-title">ทำไมต้องสั่งกับเรา</h2>
-    </div>
-    <div class="why-box why-grid">
-      <div class="why-item">
-        <div class="why-num">01</div>
-        <div class="why-title">สต็อกพร้อม ส่งไว</div>
-        <div class="why-desc">ไม่ต้องรอนำเข้า สินค้าหลักพร้อมส่งทันที รับได้ภายในวันเดียวกันสำหรับออเดอร์เช้า</div>
-      </div>
-      <div class="why-item">
-        <div class="why-num">02</div>
-        <div class="why-title">ตัดขนาดตามสั่ง</div>
-        <div class="why-desc">แผ่นยาง ท่อยาง ยางซีล — ตัดและเจาะรูได้ตามแบบ ไม่จำเป็นต้องสั่งทั้งม้วน</div>
-      </div>
-      <div class="why-item">
-        <div class="why-num">03</div>
-        <div class="why-title">ราคาขายส่ง</div>
-        <div class="why-desc">ราคาพิเศษสำหรับออเดอร์จำนวนมาก ลูกค้า B2B มีเครดิตและเงื่อนไขพิเศษ</div>
-      </div>
-      <div class="why-item">
-        <div class="why-num">04</div>
-        <div class="why-title">ช่วยเลือก Material</div>
-        <div class="why-desc">ทีมงานมีความรู้ด้านวัสดุยาง ช่วยแนะนำ compound ที่เหมาะสมกับงานของคุณ</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MASCOT TEAM -->
-<section class="section mascots-section" id="mascots">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-kicker">3 CHARACTERS • 1 TEAM • SAME VISION</div>
-      <h2 class="section-title">รู้จักทีมมาสคอต MC Rubber — ครบ จบ เรื่องยาง</h2>
-      <p class="section-desc">3 ตัวละคร • 1 ทีม • วิสัยทัศน์เดียวกัน ที่ทำหน้าที่แนะนำสินค้า ให้ความรู้ทางเทคนิค และเล่าเรื่องราวของแบรนด์อย่างชัดเจน</p>
-    </div>
-
-    <div class="mascot-grid">
-      <!-- 1. Foxxy -->
-      <article class="mascot-card foxxy">
-        <div class="mascot-img-wrap">
-          <img src="images/foxxy.jpg" alt="ฟ็อกซี่ (Foxxy)">
-        </div>
-        <div class="mascot-body">
-          <div class="mascot-name">ฟ็อกซี่ (Foxxy)</div>
-          <div class="mascot-subtitle">จิ้งจอกนักขาย — แนะนำสินค้า ราคา และช่วยเลือกสินค้าให้ตรงกับงาน</div>
-        </div>
-      </article>
-
-      <!-- 2. Hookie -->
-      <article class="mascot-card hookie">
-        <div class="mascot-img-wrap">
-          <img src="images/hookie.jpg" alt="ฮูกกี้ (Hookie)">
-        </div>
-        <div class="mascot-body">
-          <div class="mascot-name">ฮูกกี้ (Hookie)</div>
-          <div class="mascot-subtitle">นกฮูกผู้รู้เรื่องยาง — อธิบายความรู้ทางเทคนิคและช่วยเลือกใช้วัสดุได้ถูกต้อง</div>
-        </div>
-      </article>
-
-      <!-- 3. Capi -->
-      <article class="mascot-card capi">
-        <div class="mascot-img-wrap">
-          <img src="images/capi.jpg" alt="คาปิ (Capi)">
-        </div>
-        <div class="mascot-body">
-          <div class="mascot-name">คาปิ (Capi)</div>
-          <div class="mascot-subtitle">คาปิบาราผู้สร้างมิตรภาพ — เล่าเรื่อง MC Rubber ให้แบรนด์อบอุ่นและเข้าถึงง่าย</div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- QUOTATION FORM -->
-<section class="section quote-section" id="quotation">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-kicker">QUOTATION REQUEST</div>
-      <h2 class="section-title">ขอใบเสนอราคา</h2>
-      <p class="section-desc">กรอกข้อมูลด้านล่าง ทีมงานจะจัดส่งใบเสนอราคาให้ภายใน 24 ชั่วโมง</p>
-    </div>
-
-    <div class="quote-grid">
-      <!-- Left: Info -->
-      <div class="quote-info">
-        <h3>ทำไมต้องขอใบเสนอราคาจาก MC Rubber?</h3>
-        <p>เราเข้าใจว่าแต่ละงานมีความต้องการที่แตกต่างกัน ทีมงานของเราพร้อมช่วยเลือก compound วัสดุ และขนาดที่เหมาะสมที่สุด</p>
-        <div class="quote-promise">
-          <div class="quote-promise-item">
-            <div class="promise-icon">
-              <svg fill="none" stroke="#2563EB" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <text x="186" y="140" fill="#F8FAFC" font-family="Barlow Condensed, sans-serif" font-size="14" font-weight="700">CS / Wall Thickness</text>
+                <text x="186" y="157" fill="#CBD5E1" font-family="IBM Plex Sans Thai, sans-serif" font-size="11.5">
+                  <tspan x="186" dy="0">ความหนาผนังท่อ</tspan>
+                  <tspan x="186" dy="16">หรือความโตเส้นโอริง</tspan>
+                </text>
               </svg>
             </div>
-            <div class="promise-text">
-              <strong>ราคาโรงงาน ไม่ผ่านคนกลาง</strong>
-              <span>ราคาส่งสำหรับทุกออเดอร์ ไม่มีขั้นต่ำ</span>
-            </div>
           </div>
-          <div class="quote-promise-item">
-            <div class="promise-icon">
-              <svg fill="none" stroke="#2563EB" stroke-width="2" viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
-              </svg>
-            </div>
-            <div class="promise-text">
-              <strong>ตอบกลับภายใน 24 ชั่วโมง</strong>
-              <span>ทุกวันทำการ จันทร์–เสาร์</span>
-            </div>
-          </div>
-          <div class="quote-promise-item">
-            <div class="promise-icon">
-              <svg fill="none" stroke="#2563EB" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
-                <polyline points="14 2 14 8 20 8"/>
-                <line x1="16" y1="13" x2="8" y2="13"/>
-                <line x1="16" y1="17" x2="8" y2="17"/>
-              </svg>
-            </div>
-            <div class="promise-text">
-              <strong>ใบเสนอราคาอย่างเป็นทางการ</strong>
-              <span>พร้อม spec สินค้าและเงื่อนไขการชำระเงิน</span>
-            </div>
-          </div>
-          <div class="quote-promise-item">
-            <div class="promise-icon">
-              <svg fill="none" stroke="#2563EB" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
-                <polyline points="9 22 9 12 15 12 15 22"/>
-              </svg>
-            </div>
-            <div class="promise-text">
-              <strong>ตัดขนาดตามสั่ง</strong>
-              <span>บริการ custom cut สำหรับทุกขนาด</span>
-            </div>
+
+          <div class="sizing-ref-strip__table">
+            <div class="sizing-ref-strip__kicker">UNIT CONVERSION · ตารางเทียบขนาดหุน–นิ้ว–มม. โดยประมาณ</div>
+            <h3>ตารางเทียบขนาดยอดนิยมสำหรับสายยาง</h3>
+            <table class="ref-table">
+              <thead>
+                <tr>
+                  <th scope="col">เรียกแบบหุน</th>
+                  <th scope="col">นิ้ว (Inch)</th>
+                  <th scope="col">มิลลิเมตร (โดยประมาณ)</th>
+                  <th scope="col">งานที่พบบ่อย</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>2 หุน</strong></td>
+                  <td>1/4"</td>
+                  <td>~6.3 มม.</td>
+                  <td>สายน้ำมันเล็ก / สายลม</td>
+                </tr>
+                <tr>
+                  <td><strong>3 หุน</strong></td>
+                  <td>3/8"</td>
+                  <td>~9.5 มม.</td>
+                  <td>สายน้ำมัน / สายลมมาตรฐาน</td>
+                </tr>
+                <tr>
+                  <td><strong>4 หุน</strong></td>
+                  <td>1/2"</td>
+                  <td>~12.7 มม.</td>
+                  <td>สายยางน้ำ / ท่อน้ำหล่อเย็น</td>
+                </tr>
+                <tr>
+                  <td><strong>5 หุน</strong></td>
+                  <td>5/8"</td>
+                  <td>~15.9 มม.</td>
+                  <td>ท่อยางฮีตเตอร์ / ท่อน้ำ</td>
+                </tr>
+                <tr>
+                  <td><strong>6 หุน</strong></td>
+                  <td>3/4"</td>
+                  <td>~19.0 มม.</td>
+                  <td>ท่อน้ำอุตสาหกรรม / เกษตร</td>
+                </tr>
+                <tr>
+                  <td><strong>1 นิ้ว</strong></td>
+                  <td>1"</td>
+                  <td>~25.4 มม.</td>
+                  <td>ท่อส่งน้ำ / ท่อดูดเสริมลวด</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="sizing-ref-strip__note">* แนะนำให้วัดด้วยเวอร์เนียร์เป็นมิลลิเมตร (มม.) เพื่อความแม่นยำสูงสุดก่อนยืนยันสั่งซื้อ</p>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Right: Form -->
-      <div class="quote-form">
-        <form id="quotationForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label>ชื่อ-นามสกุล <span>*</span></label>
-              <input type="text" id="q_name" placeholder="ชื่อผู้ติดต่อ" required>
+    <!-- 3. PRODUCT & INDUSTRY DIRECTORY -->
+    <section class="section section--alt" id="products">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">PRODUCT &amp; INDUSTRY DIRECTORY · สารบบหมวดสินค้า</div>
+          <h2 class="section-title">หมวดหมู่ผลิตภัณฑ์ยาง ครอบคลุม 3 กลุ่มงานหลัก</h2>
+          <p class="section-desc">
+            สำรวจรายละเอียดวัสดุ มาตรฐาน และข้อมูลที่ควรเตรียมในแต่ละหมวดสินค้า คลิก “ดูสเปก &amp; วิธีเลือก” เพื่อดูเช็กลิสต์ก่อนสั่งซื้อ
+          </p>
+        </div>
+
+        <!-- 3 Industry Pillars -->
+        <div class="pillars-grid reveal">
+          <button type="button" class="pillar-card" data-filter-trigger="automotive">
+            <span class="pillar-card__num">01 · AUTOMOTIVE</span>
+            <h3 class="pillar-card__title">งานยานยนต์ &amp; อู่ซ่อมรถ</h3>
+            <p class="pillar-card__desc">ท่อยางหม้อน้ำ ท่อยางน้ำมัน ยางกันฝุ่น โอริง ซีลยาง ยางขอบประตู และชิ้นส่วนยางสำหรับช่างอู่และเจ้าของรถ DIY</p>
+            <span class="pillar-card__link">กรองดูสินค้ายานยนต์ →</span>
+          </button>
+
+          <button type="button" class="pillar-card" data-filter-trigger="industrial">
+            <span class="pillar-card__num">02 · INDUSTRIAL</span>
+            <h3 class="pillar-card__title">งานโรงงาน &amp; อุตสาหกรรม</h3>
+            <p class="pillar-card__desc">สายพานลำเลียง ท่อยางอุตสาหกรรม สายลม PU/PE/Nylon สายเสริมใยผ้า/ลวด ข้อต่อลม แผ่นยาง และ O-Ring/Gasket</p>
+            <span class="pillar-card__link">กรองดูสินค้าอุตสาหกรรม →</span>
+          </button>
+
+          <button type="button" class="pillar-card" data-filter-trigger="construction">
+            <span class="pillar-card__num">03 · CONSTRUCTION</span>
+            <h3 class="pillar-card__title">งานรับเหมา &amp; ก่อสร้าง</h3>
+            <p class="pillar-card__desc">ยางขอบประตู ยางซีลรอยต่อ แผ่นยางกันสั่น แผ่นยางรองเครื่องจักร และจัดหาสินค้ายางตามรายการโปรเจกต์</p>
+            <span class="pillar-card__link">กรองดูสินค้าก่อสร้าง →</span>
+          </button>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="กรองหมวดสินค้าตามกลุ่มงาน">
+          <button type="button" class="filter-btn is-active" data-category-filter="all" aria-pressed="true">ทั้งหมด (7 หมวดหลัก)</button>
+          <button type="button" class="filter-btn" data-category-filter="automotive" aria-pressed="false">ยานยนต์</button>
+          <button type="button" class="filter-btn" data-category-filter="industrial" aria-pressed="false">อุตสาหกรรม</button>
+          <button type="button" class="filter-btn" data-category-filter="construction" aria-pressed="false">งานรับเหมา / ก่อสร้าง</button>
+        </div>
+
+        <!-- 7 Product Cards -->
+        <div class="product-grid" id="product-grid">
+          <article class="product-card reveal" data-product-id="hose" data-pillars="automotive industrial construction">
+            <div class="product-card__media">
+              <img src="images/hose.png" alt="ท่อยาง (Rubber Hose) MC Rubber" width="400" height="240" loading="lazy">
             </div>
-            <div class="form-group">
-              <label>เบอร์โทรศัพท์ <span>*</span></label>
-              <input type="tel" id="q_phone" placeholder="08X-XXX-XXXX" required>
+            <div class="product-card__body">
+              <div class="product-card__pillars">
+                <span class="pill">ยานยนต์</span>
+                <span class="pill">อุตสาหกรรม</span>
+                <span class="pill">ก่อสร้าง</span>
+              </div>
+              <h3 class="product-card__title">ท่อยาง</h3>
+              <p class="product-card__desc">ท่อยางหม้อน้ำ ท่อน้ำมัน ท่อลม ท่อน้ำอุตสาหกรรม สายเสริมใยผ้า และสายเสริมลวดสำหรับงานดูดและส่ง</p>
+              <ul class="product-card__specs">
+                <li><strong>มาตรฐานอ้างอิง:</strong> SAE, ISO, JIS (ขึ้นอยู่กับรุ่น)</li>
+                <li><strong>ค่าที่ควรวัด:</strong> ID, OD, ความยาว และชนิดสารที่ไหลผ่าน</li>
+              </ul>
+              <div class="material-tags">
+                <span class="mat-tag">EPDM</span>
+                <span class="mat-tag">NBR</span>
+                <span class="mat-tag">Silicone</span>
+                <span class="mat-tag">เสริมใยผ้า/ลวด</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-open-modal="hose">ดูสเปก &amp; วิธีเลือก</button>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--sm"
+                  data-prefill-quote
+                  data-product="ท่อยาง"
+                  data-details="สอบถามสเปกท่อยาง / สายยางเฉพาะงาน (กรุณาช่วยเช็ก ID/OD และวัสดุที่เหมาะกับหน้างาน)">
+                  ขอราคา →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-id="door-seal" data-pillars="automotive construction">
+            <div class="product-card__media">
+              <img src="images/door-seal.png" alt="ซีลยางประตู (Door Seal) MC Rubber" width="400" height="240" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__pillars">
+                <span class="pill">ยานยนต์</span>
+                <span class="pill">ก่อสร้าง</span>
+              </div>
+              <h3 class="product-card__title">ซีลยางประตู</h3>
+              <p class="product-card__desc">ซีลยางขอบประตูรถยนต์ ยางกันเสียง กันฝุ่น กันน้ำสำหรับตู้ไฟ ห้องสะอาด และประตู-หน้าต่างอาคาร</p>
+              <ul class="product-card__specs">
+                <li><strong>หน้าตัดยอดนิยม:</strong> กระดูกงู, D-Shape, P-Shape, Hollow</li>
+                <li><strong>ค่าที่ควรวัด:</strong> รูปหน้าตัด, ความหนาขอบสันเหล็ก และความยาวรวม</li>
+              </ul>
+              <div class="material-tags">
+                <span class="mat-tag">EPDM</span>
+                <span class="mat-tag">Sponge EPDM</span>
+                <span class="mat-tag">Silicone</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-open-modal="door-seal">ดูสเปก &amp; วิธีเลือก</button>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--sm"
+                  data-prefill-quote
+                  data-product="ซีลยางประตู"
+                  data-details="สอบถามซีลยางประตู / ยางซีลรอยต่อ (สามารถส่งรูปหน้าตัดเพื่อช่วยเทียบได้)">
+                  ขอราคา →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-id="oring" data-pillars="automotive industrial">
+            <div class="product-card__media">
+              <img src="images/oring.png" alt="โอริง (O-Ring &amp; Gasket) MC Rubber" width="400" height="240" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__pillars">
+                <span class="pill">ยานยนต์</span>
+                <span class="pill">อุตสาหกรรม</span>
+              </div>
+              <h3 class="product-card__title">โอริง</h3>
+              <p class="product-card__desc">โอริงมาตรฐาน AS568, JIS (P/G/S) และระบบเมตริก สำหรับระบบไฮดรอลิก นิวเมติก ปั๊มน้ำ และเครื่องยนต์</p>
+              <ul class="product-card__specs">
+                <li><strong>มาตรฐานอ้างอิง:</strong> AS568, JIS, ISO / Metric</li>
+                <li><strong>ค่าที่ควรวัด:</strong> ID, ความโตเส้น (CS), วัสดุ และสารที่สัมผัส</li>
+              </ul>
+              <div class="material-tags">
+                <span class="mat-tag">NBR</span>
+                <span class="mat-tag">EPDM</span>
+                <span class="mat-tag">Silicone</span>
+                <span class="mat-tag">Viton</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-open-modal="oring">ดูสเปก &amp; วิธีเลือก</button>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--sm"
+                  data-prefill-quote
+                  data-product="โอริง"
+                  data-details="สอบถามสเปกโอริง / ซีลยาง (กรุณาช่วยเช็กขนาด ID/CS หรือรหัส AS568/JIS)">
+                  ขอราคา →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-id="rubber-sheet" data-pillars="industrial construction">
+            <div class="product-card__media">
+              <img src="images/rubber-sheet.png" alt="แผ่นยาง (Rubber Sheet) MC Rubber" width="400" height="240" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__pillars">
+                <span class="pill">อุตสาหกรรม</span>
+                <span class="pill">ก่อสร้าง</span>
+              </div>
+              <h3 class="product-card__title">แผ่นยาง</h3>
+              <p class="product-card__desc">แผ่นยางเรียบ แผ่นยางกันสั่น แผ่นยางปูพื้น แผ่นยางตัดปะเก็น และฟองน้ำยาง สำหรับรองเครื่องจักรและงานซ่อมบำรุง</p>
+              <ul class="product-card__specs">
+                <li><strong>รูปแบบ:</strong> ยกม้วน หรือตัดแบ่งตามความเหมาะสมของหน้างาน</li>
+                <li><strong>ค่าที่ควรวัด:</strong> ความหนา (มม.), กว้าง × ยาว และสภาพหน้างาน</li>
+              </ul>
+              <div class="material-tags">
+                <span class="mat-tag">NR</span>
+                <span class="mat-tag">EPDM</span>
+                <span class="mat-tag">NBR</span>
+                <span class="mat-tag">Silicone</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-open-modal="rubber-sheet">ดูสเปก &amp; วิธีเลือก</button>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--sm"
+                  data-prefill-quote
+                  data-product="แผ่นยาง"
+                  data-details="สอบถามแผ่นยาง / แผ่นยางกันสั่น (กรุณาระบุความหนา ขนาด และสภาพการใช้งาน)">
+                  ขอราคา →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-id="rubber-parts" data-pillars="automotive industrial construction">
+            <div class="product-card__media">
+              <img src="images/ลูกยาง.png" alt="ลูกยางและชิ้นส่วนยางขึ้นรูป MC Rubber" width="400" height="240" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__pillars">
+                <span class="pill">ยานยนต์</span>
+                <span class="pill">อุตสาหกรรม</span>
+                <span class="pill">ก่อสร้าง</span>
+              </div>
+              <h3 class="product-card__title">ลูกยาง</h3>
+              <p class="product-card__desc">ยางแป้นเบรค ลูกยางรองแท่นเครื่อง ลูกยางกันกระแทก ลูกยางสวมขา บูชยาง และชิ้นส่วนยางขึ้นรูปสำหรับรถและโรงงาน</p>
+              <ul class="product-card__specs">
+                <li><strong>ประเภทหลัก:</strong> ยางแป้นเบรค, ลูกยางรองเครื่อง, ยางกันกระแทก, บูชยาง</li>
+                <li><strong>ค่าที่ควรวัด:</strong> กว้าง × ยาว × สูง, ขนาดรู/เกลียว หรือส่งรูปชิ้นงานเดิมเทียบ</li>
+              </ul>
+              <div class="material-tags">
+                <span class="mat-tag">NR</span>
+                <span class="mat-tag">EPDM</span>
+                <span class="mat-tag">NBR</span>
+                <span class="mat-tag">ขึ้นรูป/อะไหล่</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-open-modal="rubber-parts">ดูสเปก &amp; วิธีเลือก</button>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--sm"
+                  data-prefill-quote
+                  data-product="ลูกยาง"
+                  data-details="สอบถามลูกยาง / ชิ้นส่วนยางขึ้นรูป (ระบุประเภท รุ่นรถ หรือขนาดที่วัดได้)">
+                  ขอราคา →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-id="fitting" data-pillars="industrial automotive">
+            <div class="product-card__media">
+              <img src="images/fitting.png" alt="ข้อต่อลมและฟิตติ้ง (Pneumatic Fittings) MC Rubber" width="400" height="240" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__pillars">
+                <span class="pill">อุตสาหกรรม</span>
+                <span class="pill">ยานยนต์</span>
+              </div>
+              <h3 class="product-card__title">ข้อต่อลม &amp; ฟิตติ้ง</h3>
+              <p class="product-card__desc">ข้อต่อนิวเมติกแบบสวมเร็ว (Push-in), ข้อต่อเกลียว และสายลม PU, PE, ไนลอน สำหรับระบบลมอัดในโรงงานและอู่รถ</p>
+              <ul class="product-card__specs">
+                <li><strong>ขนาด/เกลียว:</strong> สาย OD 4–16 มม., เกลียว BSP / PT / NPT</li>
+                <li><strong>ค่าที่ควรวัด:</strong> ขนาด OD สายลม, ขนาดเกลียว และแรงดันใช้งาน</li>
+              </ul>
+              <div class="material-tags">
+                <span class="mat-tag">PU</span>
+                <span class="mat-tag">PE</span>
+                <span class="mat-tag">Nylon</span>
+                <span class="mat-tag">Push-in</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-open-modal="fitting">ดูสเปก &amp; วิธีเลือก</button>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--sm"
+                  data-prefill-quote
+                  data-product="ข้อต่อลม &amp; ฟิตติ้ง"
+                  data-details="สอบถามข้อต่อลม &amp; ฟิตติ้ง / สายลม PU-PE-Nylon (ระบุขนาด OD สายลมและขนาดเกลียว)">
+                  ขอราคา →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-product-id="conveyor" data-pillars="industrial">
+            <div class="product-card__media">
+              <img src="images/conveyor.png" alt="สายพาน (Belt &amp; Conveyor) MC Rubber" width="400" height="240" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <div class="product-card__pillars">
+                <span class="pill">อุตสาหกรรม</span>
+              </div>
+              <h3 class="product-card__title">สายพาน</h3>
+              <p class="product-card__desc">สายพานลำเลียงยางดำ (EP), สายพานผิวเรียบ/บั้ง และสายพานส่งกำลังสำหรับโรงงานผลิตและงานซ่อมบำรุง</p>
+              <ul class="product-card__specs">
+                <li><strong>ค่าที่ควรระบุ:</strong> หน้ากว้าง, จำนวนชั้นผ้าใบ (Ply), ความหนา, ความยาว</li>
+                <li><strong>แบรนด์อ้างอิง:</strong> BANDO และกลุ่ม OEM คุณภาพผลิตในไทย</li>
+              </ul>
+              <div class="material-tags">
+                <span class="mat-tag">EP Belt</span>
+                <span class="mat-tag">V-Belt</span>
+                <span class="mat-tag">ทนสึก/ทนความร้อน</span>
+              </div>
+              <div class="product-card__actions">
+                <button type="button" class="btn btn--secondary btn--sm" data-open-modal="conveyor">ดูสเปก &amp; วิธีเลือก</button>
+                <button
+                  type="button"
+                  class="btn btn--ghost btn--sm"
+                  data-prefill-quote
+                  data-product="สายพาน"
+                  data-details="สอบถามสายพาน / สายพานอุตสาหกรรม (ระบุหน้ากว้าง ความยาว และจำนวนชั้นผ้าใบ)">
+                  ขอราคา →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MATERIALS & STANDARDS TECHNICAL REFERENCE + INLINE QUICK FINDER -->
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">TECHNICAL REFERENCE · วัสดุ 5 กลุ่ม &amp; มาตรฐาน</div>
+          <h2 class="section-title">ตารางอ้างอิงวัสดุยาง (Compound) และมาตรฐานที่รองรับ</h2>
+          <p class="section-desc">
+            เปรียบเทียบจุดเด่นของ EPDM, NBR, Silicone, Viton และ NR พร้อมเครื่องมือช่วยคัดกรองวัสดุเบื้องต้นตามสภาพหน้างาน
+          </p>
+        </div>
+
+        <div class="material-filter-bar" role="group" aria-label="กรองวัสดุตามคุณสมบัติเด่น">
+          <button type="button" class="material-filter-btn is-active" data-material-filter="all" aria-pressed="true">แสดงทั้งหมด (5 วัสดุ)</button>
+          <button type="button" class="material-filter-btn" data-material-filter="oil" aria-pressed="false">เด่นด้านทนน้ำมัน</button>
+          <button type="button" class="material-filter-btn" data-material-filter="heat" aria-pressed="false">เด่นด้านทนความร้อนสูง</button>
+          <button type="button" class="material-filter-btn" data-material-filter="weather" aria-pressed="false">เด่นด้านทนแดดฝน / โอโซน</button>
+          <button type="button" class="material-filter-btn" data-material-filter="general" aria-pressed="false">ยืดหยุ่น / กันกระแทก</button>
+        </div>
+
+        <div class="materials-table-wrap reveal">
+          <table class="materials-table" id="materials-table">
+            <thead>
+              <tr>
+                <th scope="col">กลุ่มวัสดุ</th>
+                <th scope="col">จุดเด่นหลัก</th>
+                <th scope="col">ทนน้ำมัน / เชื้อเพลิง</th>
+                <th scope="col">อุณหภูมิอ้างอิง</th>
+                <th scope="col">ทนแดด / โอโซน</th>
+                <th scope="col">งานที่แนะนำ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-material="EPDM" data-traits="weather heat">
+                <td data-label="กลุ่มวัสดุ"><strong>EPDM</strong><span class="mat-sub">Ethylene Propylene</span></td>
+                <td data-label="จุดเด่นหลัก">ทนแดด โอโซน น้ำ น้ำร้อน และไอน้ำได้ดีมาก ไม่กรอบแตกง่ายเมื่อใช้งานกลางแจ้ง</td>
+                <td data-label="ทนน้ำมัน / เชื้อเพลิง"><span class="rating rating--low">ไม่แนะนำ (น้ำมันปิโตรเลียม)</span></td>
+                <td data-label="อุณหภูมิอ้างอิง">ประมาณ −40°C ถึง +130°C</td>
+                <td data-label="ทนแดด / โอโซน"><span class="rating rating--high">ดีเยี่ยม</span></td>
+                <td data-label="งานที่แนะนำ">ท่อยางหม้อน้ำ, ยางขอบประตู, ซีลงานกลางแจ้ง, ซีลน้ำร้อน/ไอน้ำ</td>
+              </tr>
+              <tr data-material="NBR" data-traits="oil">
+                <td data-label="กลุ่มวัสดุ"><strong>NBR</strong><span class="mat-sub">Nitrile Rubber</span></td>
+                <td data-label="จุดเด่นหลัก">เด่นเรื่องทนน้ำมันเครื่อง น้ำมันไฮดรอลิก และเชื้อเพลิง เป็นวัสดุหลักในงานซีลอุตสาหกรรม</td>
+                <td data-label="ทนน้ำมัน / เชื้อเพลิง"><span class="rating rating--high">ดีเยี่ยม</span></td>
+                <td data-label="อุณหภูมิอ้างอิง">ประมาณ −30°C ถึง +110°C</td>
+                <td data-label="ทนแดด / โอโซน"><span class="rating rating--mid">ปานกลาง</span></td>
+                <td data-label="งานที่แนะนำ">โอริงไฮดรอลิก, ท่อยางน้ำมัน, ปะเก็นทนน้ำมัน, ชิ้นส่วนในห้องเครื่อง</td>
+              </tr>
+              <tr data-material="Silicone" data-traits="heat weather">
+                <td data-label="กลุ่มวัสดุ"><strong>Silicone</strong><span class="mat-sub">VMQ Silicone</span></td>
+                <td data-label="จุดเด่นหลัก">ทนความร้อนและเย็นจัดได้ดี ยืดหยุ่นสม่ำเสมอ มีเกรดสำหรับงานความสะอาด/อาหาร (ตามรุ่น)</td>
+                <td data-label="ทนน้ำมัน / เชื้อเพลิง"><span class="rating rating--low">จำกัด (เช็กชนิดน้ำมัน)</span></td>
+                <td data-label="อุณหภูมิอ้างอิง">ประมาณ −50°C ถึง +200°C</td>
+                <td data-label="ทนแดด / โอโซน"><span class="rating rating--high">ดีเยี่ยม</span></td>
+                <td data-label="งานที่แนะนำ">ท่อเทอร์โบ/อินเตอร์คูลเลอร์, ซีลเตาอบ, โอริงทนร้อน, แผ่นยางซิลิโคน</td>
+              </tr>
+              <tr data-material="Viton" data-traits="oil heat weather">
+                <td data-label="กลุ่มวัสดุ"><strong>Viton (FKM)</strong><span class="mat-sub">Fluoroelastomer</span></td>
+                <td data-label="จุดเด่นหลัก">ทนความร้อนสูงควบคู่กับน้ำมัน เชื้อเพลิง และสารเคมีหลายชนิด เหมาะกับงานหนักเฉพาะทาง</td>
+                <td data-label="ทนน้ำมัน / เชื้อเพลิง"><span class="rating rating--high">ดีเยี่ยม</span></td>
+                <td data-label="อุณหภูมิอ้างอิง">ประมาณ −20°C ถึง +200°C+</td>
+                <td data-label="ทนแดด / โอโซน"><span class="rating rating--high">ดีเยี่ยม</span></td>
+                <td data-label="งานที่แนะนำ">โอริงปั๊มเคมี, ซีลน้ำมันร้อนในโรงงาน, ระบบเชื้อเพลิงอุณหภูมิสูง</td>
+              </tr>
+              <tr data-material="NR" data-traits="general">
+                <td data-label="กลุ่มวัสดุ"><strong>NR</strong><span class="mat-sub">ยางธรรมชาติ (Natural Rubber)</span></td>
+                <td data-label="จุดเด่นหลัก">ยืดหยุ่นสูง รับแรงกระแทกและแรงเฉือนได้ดี ทนการฉีกขาดและเสียดสี</td>
+                <td data-label="ทนน้ำมัน / เชื้อเพลิง"><span class="rating rating--low">ไม่แนะนำ</span></td>
+                <td data-label="อุณหภูมิอ้างอิง">ประมาณ −30°C ถึง +70°C</td>
+                <td data-label="ทนแดด / โอโซน"><span class="rating rating--low">จำกัด (เหมาะงานในร่ม)</span></td>
+                <td data-label="งานที่แนะนำ">แผ่นยางกันสั่น, ยางรองเครื่องจักร, แผ่นยางปูพื้น, งานกันกระแทกทั่วไป</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="materials-disclaimer">
+          * หมายเหตุ: ค่าอุณหภูมิและคุณสมบัติข้างต้นเป็นข้อมูลอ้างอิงเบื้องต้นตามกลุ่มวัสดุ คุณสมบัติจริงขึ้นอยู่กับสูตรยาง (Compound) ความหนา และสภาพหน้างาน
+          กรุณายืนยันสเปกกับทีมงานก่อนสั่งซื้อทุกครั้ง
+        </p>
+
+        <!-- Standards & Brands -->
+        <div class="standards-brands-grid reveal">
+          <div class="standards-panel">
+            <h3 class="panel-heading">มาตรฐานสากลที่รองรับ</h3>
+            <div class="standards-list">
+              <div class="standard-card">
+                <span class="standard-card__code">ISO</span>
+                <span class="standard-card__desc">มาตรฐานอุตสาหกรรมและระบบเมตริกสากล</span>
+              </div>
+              <div class="standard-card">
+                <span class="standard-card__code">SAE</span>
+                <span class="standard-card__desc">มาตรฐานท่อยางและชิ้นส่วนยานยนต์</span>
+              </div>
+              <div class="standard-card">
+                <span class="standard-card__code">JIS</span>
+                <span class="standard-card__desc">มาตรฐานญี่ปุ่น (นิยมในเครื่องจักร &amp; รถญี่ปุ่น)</span>
+              </div>
+              <div class="standard-card">
+                <span class="standard-card__code">AS568</span>
+                <span class="standard-card__desc">มาตรฐานขนาดโอริงสากล (Dash Size)</span>
+              </div>
             </div>
           </div>
-          <div class="form-group">
-            <label>อีเมล <span>*</span></label>
-            <input type="email" id="q_email" placeholder="example@company.com" required>
+
+          <div class="brands-panel">
+            <h3 class="panel-heading">แบรนด์ที่จัดจำหน่าย &amp; กลุ่ม OEM ผลิตในไทย</h3>
+            <p class="panel-sub">คัดเลือกสินค้าจากแบรนด์ที่เชื่อถือได้ พร้อมทางเลือก OEM คุณภาพผลิตในประเทศไทย</p>
+            <div class="brand-strip" aria-label="แบรนด์สินค้าที่จำหน่าย">
+              <span class="brand-chip">NCR</span>
+              <span class="brand-chip">TAKARA</span>
+              <span class="brand-chip">LEON</span>
+              <span class="brand-chip">BANDO</span>
+              <span class="brand-chip">3M</span>
+              <span class="brand-chip">DENSO</span>
+              <span class="brand-chip">THE</span>
+              <span class="brand-chip brand-chip--accent">OEM ผลิตในไทย</span>
+            </div>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label>ประเภทสินค้า <span>*</span></label>
-              <select id="q_product" required>
-                <option value="">— เลือกสินค้า —</option>
-                <option>โอริง (O-Ring)</option>
-                <option>ท่อยาง (Rubber Hose)</option>
-                <option>แผ่นยาง (Rubber Sheet)</option>
-                <option>ยางซีลประตู (Door Seal)</option>
-                <option>ข้อต่อลม (Pneumatic Fitting)</option>
-                <option>สายพานลำเลียง (Conveyor Belt)</option>
-                <option>อื่นๆ</option>
+        </div>
+
+        <!-- Compact Inline Quick Material Recommender -->
+        <div class="inline-finder reveal" id="finder">
+          <div class="inline-finder__head">
+            <div>
+              <span class="section-kicker">INTERACTIVE TECHNICAL GUIDE</span>
+              <h3 class="inline-finder__title">เครื่องมือช่วยคัดกรองวัสดุยางเบื้องต้นตามหน้างาน</h3>
+            </div>
+            <p class="inline-finder__sub">เลือกลักษณะงาน + สารสัมผัส เพื่อดูแนวทางวัสดุและสิ่งที่ควรวัดก่อนสั่งซื้อ</p>
+          </div>
+
+          <div class="inline-finder__controls">
+            <div class="finder-group" data-finder-group="application" role="group" aria-labelledby="finder-step-1">
+              <div class="finder-step-label" id="finder-step-1">1. กลุ่มงานหลัก</div>
+              <div class="finder-chips">
+                <button type="button" class="finder-chip is-active" data-finder-app="automotive" aria-pressed="true">ยานยนต์ / ซ่อมรถ</button>
+                <button type="button" class="finder-chip" data-finder-app="industrial" aria-pressed="false">โรงงาน / อุตสาหกรรม</button>
+                <button type="button" class="finder-chip" data-finder-app="construction" aria-pressed="false">งานรับเหมา / ก่อสร้าง</button>
+                <button type="button" class="finder-chip" data-finder-app="general" aria-pressed="false">งานทั่วไป / DIY</button>
+              </div>
+            </div>
+
+            <div class="finder-group" data-finder-group="environment" role="group" aria-labelledby="finder-step-2">
+              <div class="finder-step-label" id="finder-step-2">2. สภาพแวดล้อมหรือสารที่สัมผัส</div>
+              <div class="finder-chips">
+                <button type="button" class="finder-chip is-active" data-finder-env="water-weather" aria-pressed="true">น้ำ / ไอน้ำ / แดดฝน</button>
+                <button type="button" class="finder-chip" data-finder-env="oil-fuel" aria-pressed="false">น้ำมัน / เชื้อเพลิง</button>
+                <button type="button" class="finder-chip" data-finder-env="high-temp" aria-pressed="false">ความร้อนสูง / สารเคมี</button>
+                <button type="button" class="finder-chip" data-finder-env="air-pressure" aria-pressed="false">ลม / แรงดัน / นิวเมติก</button>
+                <button type="button" class="finder-chip" data-finder-env="seal-vibration" aria-pressed="false">กันกระแทก / ซีลรอยต่อ</button>
+              </div>
+            </div>
+
+            <div class="finder-group">
+              <label class="finder-step-label" for="finder-product-type">3. หมวดสินค้า (ตัวเลือกเสริม)</label>
+              <select id="finder-product-type" class="finder-select">
+                <option value="all">ให้ระบบแนะนำตามลักษณะงาน</option>
+                <option value="hose">ท่อยาง</option>
+                <option value="door-seal">ซีลยางประตู</option>
+                <option value="oring">โอริง</option>
+                <option value="rubber-sheet">แผ่นยาง</option>
+                <option value="rubber-parts">ลูกยาง</option>
+                <option value="fitting">ข้อต่อลม &amp; ฟิตติ้ง</option>
+                <option value="conveyor">สายพาน</option>
+                <option value="other">อื่นๆ</option>
               </select>
             </div>
-            <div class="form-group">
-              <label>ปริมาณ / จำนวน <span>*</span></label>
-              <input type="text" id="q_quantity" placeholder="เช่น 100 ชิ้น / 10 เมตร" required>
+          </div>
+
+          <div class="finder-result" id="finder-result" aria-live="polite">
+            <div class="finder-result__header">
+              <div>
+                <span class="finder-result__kicker">แนวทางที่แนะนำเบื้องต้น</span>
+                <h4 class="finder-result__title">ยางกลุ่ม EPDM สำหรับงานยานยนต์ที่สัมผัสน้ำ น้ำหล่อเย็น และสภาพอากาศ</h4>
+              </div>
+              <div class="finder-result__materials">
+                <span class="mat-tag mat-tag--accent">EPDM (แนะนำหลัก)</span>
+                <span class="mat-tag">Silicone (ทางเลือกทนร้อนสูง)</span>
+              </div>
+            </div>
+            <div class="finder-result__grid">
+              <div class="finder-result__box">
+                <h5>หมวดสินค้าที่มักใช้ร่วมกัน</h5>
+                <p>ท่อยางหม้อน้ำ (EPDM Automotive Hose), ยางขอบประตู EPDM, โอริง EPDM</p>
+              </div>
+              <div class="finder-result__box">
+                <h5>สิ่งที่ควรวัดหรือเตรียมก่อนสั่ง</h5>
+                <ul class="finder-result__checklist">
+                  <li>วัด <strong>ID (รูใน)</strong> และ <strong>OD (วงนอก)</strong> เป็นมิลลิเมตร</li>
+                  <li>ระบุความยาวหรือรุ่นรถ / รหัสอะไหล่เดิม (ถ้ามี)</li>
+                  <li>เช็กว่ามีโอกาสสัมผัสคราบน้ำมันเครื่องหรือไม่ (EPDM ไม่เหมาะกับน้ำมันปิโตรเลียม)</li>
+                </ul>
+              </div>
+            </div>
+            <p class="finder-result__caution">
+              * คำแนะนำเบื้องต้นเพื่อช่วยคัดกรองแนวทาง กรุณายืนยันขนาด ID/OD แรงดัน และอุณหภูมิใช้งานจริงกับทีมงานก่อนสั่งซื้อทุกครั้ง
+            </p>
+            <div class="finder-result__actions">
+              <button
+                type="button"
+                class="btn btn--primary btn--sm"
+                data-prefill-quote
+                data-product="ท่อยาง"
+                data-material="EPDM"
+                data-details="กลุ่มงาน: ยานยนต์ / ซ่อมรถ | สภาพแวดล้อม: น้ำ / ไอน้ำ / แดดฝน | วัสดุที่สนใจ: EPDM">
+                ส่งสเปกนี้ไปหน้าขอใบเสนอราคา →
+              </button>
+              <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="btn btn--line btn--sm">
+                ส่งรูปเช็กสเปกทาง LINE @610leywa
+              </a>
             </div>
           </div>
-          <div class="form-group">
-            <label>Spec / รายละเอียดเพิ่มเติม</label>
-            <textarea id="q_note" placeholder="วัสดุ (NBR/EPDM/Silicone), ขนาด, มาตรฐาน หรือรายละเอียดงาน"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TECHNICAL FAQ ACCORDION -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">FREQUENTLY ASKED QUESTIONS · คำถามที่พบบ่อย</div>
+          <h2 class="section-title">ตอบข้อสงสัยยอดฮิตเรื่องการเลือกซื้อและเช็กสเปกยาง</h2>
+          <p class="section-desc">
+            รวบรวมคำถามจริงที่ลูกค้าทั้งฝั่งช่างอู่ ฝ่ายจัดซื้อโรงงาน ผู้รับเหมา และเจ้าของรถถามบ่อยที่สุด — <em>Easy to Ask. Easy to Talk.</em>
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <h3 class="faq-item__heading">
+              <button type="button" class="faq-trigger" id="faq-btn-1" data-faq-trigger aria-expanded="true" aria-controls="faq-panel-1">
+                <span>1. ไม่รู้ชื่อรุ่นหรือรหัสสินค้ายางที่ต้องการ ต้องเริ่มต้นอย่างไร?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <p>
+                ไม่ต้องกังวลเรื่องชื่อเรียกทางเทคนิคครับ แค่ถ่ายรูปชิ้นงานเดิมวางเทียบกับไม้บรรทัดหรือเวอร์เนียร์ แล้วเล่าให้ฟังว่าใช้งานตรงจุดไหน
+                (เช่น โดนน้ำ น้ำมัน ลม หรือความร้อน) ส่งมาทาง LINE <strong>@610leywa</strong> ทีมงานจะช่วยแกะประเภทสินค้าและแนะนำแนวทางที่เหมาะสมให้ครับ
+              </p>
+            </div>
           </div>
-          <button type="submit" class="btn-submit" id="submitBtn">
-            ส่งคำขอใบเสนอราคา →
-          </button>
-          <p class="form-notice">ข้อมูลของคุณจะถูกใช้เพื่อจัดทำใบเสนอราคาเท่านั้น</p>
-        </form>
-        <div class="form-success" id="formSuccess">
-          <p>✅ ส่งคำขอเรียบร้อยแล้ว!</p>
-          <p style="font-weight:400; font-size:0.85rem; color:#047857; margin-top:6px;">ทีมงาน MC Rubber จะติดต่อกลับภายใน 24 ชั่วโมง</p>
+
+          <div class="faq-item">
+            <h3 class="faq-item__heading">
+              <button type="button" class="faq-trigger" id="faq-btn-2" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-2">
+                <span>2. สามารถส่งรูปชิ้นงานเพื่อช่วยเทียบขนาด ID / OD หรือหน้าตัดก่อนสั่งได้ไหม?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>
+                ได้ครับ เรายินดีช่วยเช็กขนาด <strong>ID / OD / ความหนา / ความโตเส้น CS</strong> หรือรูปหน้าตัดยางขอบประตูให้ก่อนสั่งซื้อ
+                เพื่อลดความผิดพลาด โดยทีมงานจะยืนยันขนาดและสเปกร่วมกับลูกค้าก่อนเปิดออเดอร์ทุกครั้ง (ไม่เดาและไม่รับประกันแบบไม่ตรวจสเปก)
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-item__heading">
+              <button type="button" class="faq-trigger" id="faq-btn-3" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-3">
+                <span>3. งานแบบไหนควรเลือก EPDM และงานแบบไหนควรเลือก NBR?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>
+                <strong>EPDM</strong> เด่นเรื่องทนแดด โอโซน น้ำ น้ำหล่อเย็น และไอน้ำ (เช่น ท่อยางหม้อน้ำ, ยางขอบประตู) แต่ไม่แนะนำให้สัมผัสน้ำมันปิโตรเลียม
+                ส่วน <strong>NBR</strong> เด่นเรื่องทนน้ำมันเครื่อง น้ำมันไฮดรอลิก และเชื้อเพลิง (เช่น โอริงไฮดรอลิก, ท่อยางน้ำมัน)
+                หากหน้างานทั้งร้อนจัดและโดนน้ำมันหรือสารเคมี ทีมงานอาจแนะนำขยับไปกลุ่ม <strong>Viton (FKM)</strong> แทนครับ
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-item__heading">
+              <button type="button" class="faq-trigger" id="faq-btn-4" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-4">
+                <span>4. ลูกค้าองค์กร (B2B) หรือผู้รับเหมา สามารถขอใบเสนอราคาและใบกำกับภาษีได้ไหม?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>
+                ได้ครับ MC Rubber รองรับการจัดทำ<strong>ใบเสนอราคาอย่างเป็นทางการ</strong> ออก<strong>ใบกำกับภาษีเต็มรูปแบบ</strong>
+                และให้ข้อมูลกลุ่มวัสดุ/มาตรฐานอ้างอิง (ISO, SAE, JIS, AS568) เพื่อประกอบการอนุมัติจัดซื้อสำหรับโรงงานและงานโครงการ
+                สามารถส่งรายการผ่าน<a href="landing.html#quotation">หน้าขอใบเสนอราคา</a> หรือส่ง BOQ ทาง LINE @610leywa ได้เลยครับ
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-item__heading">
+              <button type="button" class="faq-trigger" id="faq-btn-5" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-5">
+                <span>5. MC Rubber มีหน้าร้านอยู่ที่ไหน และจัดส่งสินค้าอย่างไร?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>
+                เรามีหน้าร้านหลัก 1 สาขา ตั้งอยู่ที่ <strong>76/13 ถนนแจ้งวัฒนะ บางเขน กรุงเทพฯ</strong> เปิดทำการวันจันทร์–เสาร์ โทร <a href="tel:029700613">02-9700-613</a>
+                สามารถนำชิ้นงานเดิมมาเทียบที่หน้าร้าน หรือสั่งซื้อออนไลน์ผ่าน LINE @610leywa, Shopee, Lazada และ TikTok Shop พร้อมจัดส่งทั่วประเทศไทยครับ
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-item__heading">
+              <button type="button" class="faq-trigger" id="faq-btn-6" data-faq-trigger aria-expanded="false" aria-controls="faq-panel-6">
+                <span>6. หากเป็นอะไหล่ยางเฉพาะทางหรือรุ่นที่หายาก ทางร้านช่วยค้นหาได้หรือไม่?</span>
+                <span class="faq-trigger__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>
+                จุดแข็งหนึ่งของทีมเราคือการช่วยค้นหาและเทียบสเปกอะไหล่ยางหายากครับ เราจะช่วยตรวจสอบจากมาตรฐานและขนาดจริง
+                หรือแนะนำทางเลือกทดแทนที่ใช้งานได้พร้อมอธิบายข้อจำกัดอย่างตรงไปตรงมา เพื่อให้คุณได้ทางออกที่เหมาะสมที่สุดสำหรับหน้างานครับ
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="form-error" id="formError">
-          ❌ เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง หรือติดต่อผ่าน LINE
+      </div>
+    </section>
+
+    <!-- 6. FULL CONTACT, STOREFRONT & OMNICHANNEL DIRECTORY -->
+    <section class="section" id="contact-hub">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">CONTACT &amp; OMNICHANNEL DIRECTORY · ช่องทางติดต่ออย่างเป็นทางการ</div>
+          <h2 class="section-title">หน้าร้านแจ้งวัฒนะ บางเขน และศูนย์รวมช่องทางติดต่อ MC Rubber</h2>
+          <p class="section-desc">
+            ดูแลอย่างใกล้ชิดโดยทีมงานธุรกิจครอบครัวเฉพาะทาง 4 คน พร้อมให้คำแนะนำอย่างตรงไปตรงมาทั้งที่หน้าร้านและออนไลน์
+          </p>
         </div>
+
+        <div class="contact-dir-grid reveal">
+          <div class="storefront-frame">
+            <img
+              src="images/storefront.jpg"
+              alt="หน้าร้าน เอ็ม ซี รับเบอร์ (MC Rubber) 76/13 ถนนแจ้งวัฒนะ บางเขน กรุงเทพฯ"
+              width="640"
+              height="420"
+              loading="lazy">
+            <div class="storefront-frame__caption">
+              <strong>เอ็ม ซี รับเบอร์ (MC Rubber)</strong> · สาขาหลัก 76/13 ถนนแจ้งวัฒนะ บางเขน กรุงเทพฯ
+            </div>
+          </div>
+
+          <div class="contact-dir-details">
+            <div class="contact-fact-list">
+              <div class="contact-fact">
+                <span class="contact-fact__label">ที่ตั้งหน้าร้าน (1 สาขาหลัก)</span>
+                <strong class="contact-fact__val">76/13 ถนนแจ้งวัฒนะ บางเขน กรุงเทพฯ</strong>
+                <span class="contact-fact__sub">นำชิ้นงานเดิมเข้ามาเทียบขนาดและหน้าตัดที่หน้าร้านได้</span>
+              </div>
+              <div class="contact-fact">
+                <span class="contact-fact__label">วันทำการ &amp; โทรศัพท์</span>
+                <a href="tel:029700613" class="contact-fact__val contact-fact__link">02-9700-613</a>
+                <span class="contact-fact__sub">เปิดให้บริการ วันจันทร์ – วันเสาร์</span>
+              </div>
+              <div class="contact-fact contact-fact--line">
+                <span class="contact-fact__label">LINE Official Account (ส่งรูปเช็กสเปกไว)</span>
+                <strong class="contact-fact__val">@610leywa</strong>
+                <div class="contact-fact__actions">
+                  <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="btn btn--line btn--sm">เปิดแชท LINE</a>
+                  <button type="button" class="btn btn--secondary btn--sm" data-copy-line="@610leywa">คัดลอก LINE ID</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-dir-map-row">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=MC+Rubber+76%2F13+%E0%B8%96%E0%B8%99%E0%B8%99%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B0+%E0%B8%9A%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%99"
+                target="_blank"
+                rel="noopener"
+                class="btn btn--secondary">
+                เปิดแผนที่หน้าร้าน (Google Maps) →
+              </a>
+              <a href="tel:029700613" class="btn btn--ghost">โทร 02-9700-613</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Online Channels Directory -->
+        <div class="omnichannel-block reveal">
+          <h3 class="omnichannel-block__title">ช่องทางออนไลน์และ Marketplace อย่างเป็นทางการ</h3>
+          <div class="omnichannel-grid">
+            <a href="https://shopee.co.th/gapgab?categoryId=100636&entryPoint=ShopByPDP&itemId=57170034542" target="_blank" rel="noopener" class="channel-card">
+              <span class="channel-card__name">Shopee Store</span>
+              <span class="channel-card__sub">สั่งซื้อสินค้าออนไลน์สะดวก</span>
+            </a>
+            <a href="https://www.lazada.co.th/shop/nbg-corporate/?spm=a2o4m.pdp_revamp.seller.1.75f82230OE9Nxb&itemId=16340491312&channelSource=pdp" target="_blank" rel="noopener" class="channel-card">
+              <span class="channel-card__name">Lazada</span>
+              <span class="channel-card__sub">หน้าร้านออนไลน์ NBG / MC</span>
+            </a>
+            <a href="https://www.tiktok.com/@nbg_cor" target="_blank" rel="noopener" class="channel-card">
+              <span class="channel-card__name">TikTok Shop</span>
+              <span class="channel-card__sub">@nbg_cor · รีวิวสินค้ายาง</span>
+            </a>
+            <a href="https://www.facebook.com/MCRUBBEROffice" target="_blank" rel="noopener" class="channel-card">
+              <span class="channel-card__name">Facebook</span>
+              <span class="channel-card__sub">MCRUBBEROffice</span>
+            </a>
+            <a href="https://www.instagram.com/mc_rubber_14/?hl=en" target="_blank" rel="noopener" class="channel-card">
+              <span class="channel-card__name">Instagram</span>
+              <span class="channel-card__sub">@mc_rubber_14</span>
+            </a>
+            <a href="https://www.youtube.com/channel/UCjUO_mTBxJQTuU7iNXa4CYg" target="_blank" rel="noopener" class="channel-card">
+              <span class="channel-card__name">YouTube</span>
+              <span class="channel-card__sub">วิดีโอความรู้และสินค้า</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bridge Callout to Dedicated Quotation Landing Page -->
+        <div class="landing-bridge-card reveal">
+          <div class="landing-bridge-card__content">
+            <span class="landing-bridge-card__kicker">DEDICATED QUOTATION LANDING PAGE</span>
+            <h3>ต้องการส่งรายการขอใบเสนอราคา หรือขอเอกสาร B2B / ใบกำกับภาษี?</h3>
+            <p>
+              ไปที่หน้าขอใบเสนอราคาโดยตรงเพื่อกรอกรายการสินค้า ปริมาณ และสเปก ทีมงาน MC Rubber จะตรวจสเปกและตอบกลับภายใน 24 ชั่วโมง (วันทำการ จันทร์–เสาร์)
+            </p>
+          </div>
+          <div class="landing-bridge-card__actions">
+            <a href="landing.html#quotation" class="btn btn--primary">ไปหน้าขอใบเสนอราคา (Landing Page) →</a>
+            <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="btn btn--line">แชท LINE @610leywa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- EDITORIAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">MC <span>RUBBER</span></div>
+          <p class="footer-tagline">ครบ จบ เรื่องยาง — One Stop Rubber Solution</p>
+          <p class="footer-about">
+            ศูนย์รวมความรู้และจำหน่ายผลิตภัณฑ์ยางสำหรับยานยนต์ อุตสาหกรรม และงานรับเหมา
+            ช่วยให้คุณเลือกสินค้าตรงงานและเช็กสเปก ID/OD ได้อย่างมั่นใจ
+          </p>
+          <address class="footer-address">
+            <div>76/13 ถนนแจ้งวัฒนะ บางเขน กรุงเทพฯ (จ.–ส.)</div>
+            <div>โทร: <a href="tel:029700613">02-9700-613</a></div>
+            <div class="footer-line-row">
+              LINE OA: <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener">@610leywa</a>
+              <button type="button" class="footer-copy-btn" data-copy-line="@610leywa">คัดลอก ID</button>
+            </div>
+          </address>
+        </div>
+
+        <div class="footer-col">
+          <h4>คลังความรู้ &amp; สารบบ</h4>
+          <ul>
+            <li><a href="shop.html">ร้านค้าออนไลน์ (MC Rubber Shop)</a></li>
+            <li><a href="#knowledge">บทความความรู้เรื่องยาง</a></li>
+            <li><a href="#products">สารบบหมวดสินค้า (7 หมวด)</a></li>
+            <li><a href="#materials">เปรียบเทียบวัสดุ 5 กลุ่ม</a></li>
+            <li><a href="#finder">เครื่องมือช่วยเลือกวัสดุ</a></li>
+            <li><a href="#faq">คำถามที่พบบ่อย (FAQ)</a></li>
+            <li><a href="#contact-hub">หน้าร้าน &amp; ช่องทางติดต่อ</a></li>
+            <li><a href="landing.html#quotation">หน้าขอใบเสนอราคา (Landing Page)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>หมวดสินค้าหลัก</h4>
+          <ul>
+            <li><a href="#products" data-open-modal="hose">ท่อยาง</a></li>
+            <li><a href="#products" data-open-modal="door-seal">ซีลยางประตู</a></li>
+            <li><a href="#products" data-open-modal="oring">โอริง</a></li>
+            <li><a href="#products" data-open-modal="rubber-sheet">แผ่นยาง</a></li>
+            <li><a href="#products" data-open-modal="rubber-parts">ลูกยาง</a></li>
+            <li><a href="#products" data-open-modal="fitting">ข้อต่อลม &amp; ฟิตติ้ง</a></li>
+            <li><a href="#products" data-open-modal="conveyor">สายพาน</a></li>
+            <li><a href="landing.html?product=%E0%B8%AD%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B9%86#quotation">อื่นๆ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>ช่องทางออนไลน์</h4>
+          <ul>
+            <li><a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener">LINE Official (@610leywa)</a></li>
+            <li><a href="https://shopee.co.th/gapgab?categoryId=100636&entryPoint=ShopByPDP&itemId=57170034542" target="_blank" rel="noopener">Shopee Store</a></li>
+            <li><a href="https://www.lazada.co.th/shop/nbg-corporate/?spm=a2o4m.pdp_revamp.seller.1.75f82230OE9Nxb&itemId=16340491312&channelSource=pdp" target="_blank" rel="noopener">Lazada</a></li>
+            <li><a href="https://www.tiktok.com/@nbg_cor" target="_blank" rel="noopener">TikTok (@nbg_cor)</a></li>
+            <li><a href="https://www.facebook.com/MCRUBBEROffice" target="_blank" rel="noopener">Facebook (MCRUBBEROffice)</a></li>
+            <li><a href="https://www.instagram.com/mc_rubber_14/?hl=en" target="_blank" rel="noopener">Instagram (@mc_rubber_14)</a></li>
+            <li><a href="https://www.youtube.com/channel/UCjUO_mTBxJQTuU7iNXa4CYg" target="_blank" rel="noopener">YouTube Channel</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MC Rubber (เอ็ม ซี รับเบอร์). สงวนลิขสิทธิ์</p>
+        <p class="footer-disclaimer">บทความและข้อมูลสเปกบนเว็บไซต์เป็นแนวทางเบื้องต้น กรุณายืนยันขนาด ID/OD และเงื่อนไขการใช้งานจริงกับทีมงานก่อนสั่งซื้อ</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ARTICLE READER MODAL -->
+  <div
+    class="modal modal--article"
+    id="article-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="article-modal-title"
+    hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" tabindex="-1">
+      <div class="modal__header">
+        <div>
+          <span class="modal__kicker" id="article-modal-kicker">KNOWLEDGE ARTICLE</span>
+          <h3 class="modal__title" id="article-modal-title">บทความความรู้เรื่องยาง</h3>
+          <div class="modal__meta" id="article-modal-meta"></div>
+        </div>
+        <button type="button" class="modal__close" id="article-modal-close" data-close-modal aria-label="ปิดบทความ">&times;</button>
+      </div>
+      <div class="modal__body" id="article-modal-body">
+        <!-- Populated dynamically by scripts/app.js from window.MCRubberData.articles -->
+      </div>
+      <div class="modal__footer">
+        <button type="button" class="btn btn--primary" id="article-modal-quote-btn">ขอใบเสนอราคาจากบทความนี้ →</button>
+        <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="btn btn--line">สอบถามเพิ่มเติมทาง LINE @610leywa</a>
       </div>
     </div>
   </div>
-</section>
 
-<!-- CTA -->
-<section class="cta-strip" id="contact">
-  <div class="cta-inner">
-    <div class="cta-text">
-      <h2>ต้องการใบเสนอราคาหรือปรึกษาเรื่องสินค้า?</h2>
-      <p>ทีมงานพร้อมให้คำปรึกษาและส่งใบเสนอราคาภายใน 24 ชั่วโมง</p>
-    </div>
-    <div class="cta-contacts">
-      <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="contact-btn primary-contact">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="#2563EB">
-          <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.105.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
-        </svg>
-        LINE Official
-      </a>
-      <a href="tel:029700613" class="contact-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
-        </svg>
-        โทรสอบถาม 02-9700-613
-      </a>
-      <a href="https://shopee.co.th/gapgab?categoryId=100636&entryPoint=ShopByPDP&itemId=57170034542" target="_blank" rel="noopener" class="contact-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <path d="M16 10a4 4 0 01-8 0"/>
-        </svg>
-        Shopee Store
-      </a>
-      <a href="https://www.lazada.co.th/shop/nbg-corporate/?spm=a2o4m.pdp_revamp.seller.1.75f82230OE9Nxb&itemId=16340491312&channelSource=pdp" target="_blank" rel="noopener" class="contact-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
-          <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-          <line x1="12" y1="22.08" x2="12" y2="12"/>
-        </svg>
-        Lazada
-      </a>
-      <a href="https://www.facebook.com/MCRUBBEROffice" target="_blank" rel="noopener" class="contact-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
-          <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
-        </svg>
-        Facebook
-      </a>
-      <a href="https://www.instagram.com/mc_rubber_14/?hl=en" target="_blank" rel="noopener" class="contact-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-          <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
-          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-        </svg>
-        Instagram
-      </a>
-      <a href="https://www.tiktok.com/@nbg_cor" target="_blank" rel="noopener" class="contact-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
-          <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
-        </svg>
-        TikTok
-      </a>
-      <a href="https://www.youtube.com/channel/UCjUO_mTBxJQTuU7iNXa4CYg" target="_blank" rel="noopener" class="contact-btn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
-          <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-        </svg>
-        YouTube
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div>
-      <div class="footer-logo">MC <span>RUBBER</span></div>
-      <p class="footer-about">จำหน่ายผลิตภัณฑ์ยางสำหรับอุตสาหกรรม ยานยนต์ และงานรับเหมา ครบวงจร บริการตัดขนาดตามสั่ง ราคาส่ง</p>
-      <div style="margin-top:20px; font-size:0.8rem; line-height:1.8;">
-        76/13 ถนนแจ้งวัฒนะ บางเขน กรุงเทพฯ<br>
-        โทร: <a href="tel:029700613" style="color:rgba(255,255,255,0.75); text-decoration:none;">02-9700-613</a>
+  <!-- PRODUCT SPEC QUICK-VIEW MODAL -->
+  <div
+    class="modal"
+    id="spec-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="spec-modal-title"
+    hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" tabindex="-1">
+      <div class="modal__header">
+        <div>
+          <span class="modal__kicker" id="spec-modal-kicker">SPEC QUICK-VIEW</span>
+          <h3 class="modal__title" id="spec-modal-title">รายละเอียดหมวดสินค้า</h3>
+        </div>
+        <button type="button" class="modal__close" id="spec-modal-close" data-close-modal aria-label="ปิดหน้าต่าง">&times;</button>
+      </div>
+      <div class="modal__body" id="spec-modal-body">
+        <!-- Populated dynamically by scripts/app.js from window.MCRubberData.products -->
+      </div>
+      <div class="modal__footer">
+        <button type="button" class="btn btn--primary" id="spec-modal-quote-btn">ขอใบเสนอราคาหมวดนี้ →</button>
+        <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="btn btn--line">สอบถามทาง LINE @610leywa</a>
       </div>
     </div>
-    <div class="footer-col">
-      <h4>สินค้า</h4>
-      <ul>
-        <li><a href="#products">โอริง</a></li>
-        <li><a href="#products">ท่อยาง</a></li>
-        <li><a href="#products">แผ่นยาง</a></li>
-        <li><a href="#products">ยางซีลประตู</a></li>
-        <li><a href="#products">ข้อต่อลม</a></li>
-        <li><a href="#products">สายพานลำเลียง</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>ช่องทางออนไลน์</h4>
-      <ul>
-        <li>
-          <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314z"/></svg>
-            LINE Official
-          </a>
-        </li>
-        <li>
-          <a href="https://shopee.co.th/gapgab?categoryId=100636&entryPoint=ShopByPDP&itemId=57170034542" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
-            Shopee
-          </a>
-        </li>
-        <li>
-          <a href="https://www.lazada.co.th/shop/nbg-corporate/?spm=a2o4m.pdp_revamp.seller.1.75f82230OE9Nxb&itemId=16340491312&channelSource=pdp" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-            Lazada
-          </a>
-        </li>
-        <li>
-          <a href="https://www.facebook.com/MCRUBBEROffice" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
-            Facebook
-          </a>
-        </li>
-        <li>
-          <a href="https://www.instagram.com/mc_rubber_14/?hl=en" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            Instagram
-          </a>
-        </li>
-        <li>
-          <a href="https://www.tiktok.com/@nbg_cor" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
-            TikTok
-          </a>
-        </li>
-        <li>
-          <a href="https://www.youtube.com/channel/UCjUO_mTBxJQTuU7iNXa4CYg" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            YouTube
-          </a>
-        </li>
-      </ul>
-    </div>
   </div>
-  <div class="footer-bottom">
-    <p>© 2025 MC Rubber. สงวนลิขสิทธิ์</p>
-    <div class="channels">
-      <a href="https://lin.ee/ODkqSsG" target="_blank" rel="noopener" class="channel-badge">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314z"/></svg>
-        LINE
-      </a>
-      <a href="https://shopee.co.th/gapgab?categoryId=100636&entryPoint=ShopByPDP&itemId=57170034542" target="_blank" rel="noopener" class="channel-badge">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
-        SHOPEE
-      </a>
-      <a href="https://www.lazada.co.th/shop/nbg-corporate/?spm=a2o4m.pdp_revamp.seller.1.75f82230OE9Nxb&itemId=16340491312&channelSource=pdp" target="_blank" rel="noopener" class="channel-badge">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
-        LAZADA
-      </a>
-      <a href="https://www.facebook.com/MCRUBBEROffice" target="_blank" rel="noopener" class="channel-badge">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
-        FACEBOOK
-      </a>
-      <a href="https://www.instagram.com/mc_rubber_14/?hl=en" target="_blank" rel="noopener" class="channel-badge">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/></svg>
-        INSTAGRAM
-      </a>
-      <a href="https://www.tiktok.com/@nbg_cor" target="_blank" rel="noopener" class="channel-badge">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
-        TIKTOK
-      </a>
-      <a href="https://www.youtube.com/channel/UCjUO_mTBxJQTuU7iNXa4CYg" target="_blank" rel="noopener" class="channel-badge">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-        YOUTUBE
-      </a>
-    </div>
-  </div>
-</footer>
 
-<!-- EmailJS -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script>
-(function(){
-  emailjs.init({ publicKey: '10JERvS2nR6zsP9Lr' });
-})();
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
-document.getElementById('quotationForm').addEventListener('submit', function(e) {
-  e.preventDefault();
-
-  var btn = document.getElementById('submitBtn');
-  var successBox = document.getElementById('formSuccess');
-  var errorBox   = document.getElementById('formError');
-
-  btn.disabled = true;
-  btn.textContent = 'กำลังส่ง...';
-  successBox.classList.remove('show');
-  errorBox.classList.remove('show');
-
-  var orderId = 'QT-' + Date.now().toString().slice(-6);
-
-  var params = {
-    order_id : orderId,
-    name     : document.getElementById('q_name').value,
-    phone    : document.getElementById('q_phone').value,
-    email    : document.getElementById('q_email').value,
-    product  : document.getElementById('q_product').value,
-    quantity : document.getElementById('q_quantity').value,
-    note     : document.getElementById('q_note').value || '-'
-  };
-
-  emailjs.send('service_e3bbql9', 'template_MC_Quatation', params)
-    .then(function() {
-      successBox.classList.add('show');
-      document.getElementById('quotationForm').reset();
-      btn.disabled = false;
-      btn.textContent = 'ส่งคำขอใบเสนอราคา →';
-    }, function(err) {
-      console.error('EmailJS error:', err);
-      errorBox.classList.add('show');
-      btn.disabled = false;
-      btn.textContent = 'ส่งคำขอใบเสนอราคา →';
-    });
-});
-</script>
-
+  <!-- Scripts -->
+  <script src="data/mc-rubber.js"></script>
+  <script src="scripts/app.js"></script>
 </body>
 </html>
